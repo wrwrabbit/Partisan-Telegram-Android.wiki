@@ -1,16 +1,21 @@
 **Why do I need PTelegram?**
+
 PTelegram will help hide data from an intruder or send a message in case of login with a false password code.
 
 **How does PTelegram help in hiding data?**
+
 PTelegram functionality is based on code passwords. The original Telegram also can protect the application with a passcode. Our modification allows you to additionally set up false code passwords. In day-to-day use, the main password code must be entered. If an intruder tries to unlock the app, you will need to tell him/her a false password code, then PTelegram will be unlocked with the configured actions.
 
 **Can an intruder understand that the app is not original?**
+
 A technical expert will be able to figure out that the app is modified, an ordinary security officer won't. We try to disguise the application as much as possible as the original Telegram.
 
 **What happens if an intruder changes or removes the password code in the app? Will he be able to find out that it is a partisan Telegram, or bypass the restrictions imposed by a false code-password?**
+
 There is no way for an intruder to know that it is a partisan Telegram or to bypass the restrictions. Changes in such a case will only be reflected in the false code-password, not in the original one.
 
 **I can't install the app, what should I do?**
+
 First, make sure that the apk file is saved in the download and run from there. You won't be able to run it directly from the app. Secondly, make sure that the original Telegram app has been removed. You may also have a second space or similar application installed to clone and hide Telegram (knox secured folder, etc.). If this is the case, it will need to be removed from those apps as well. In some phone models, you will have to remove the second space for the app to install. If you have third-party clients (Telegram X, BGram, Telegraph, etc.) installed, there is NO need to uninstall them.
 
 Check that there is enough free space on your phone. If necessary, remove unnecessary applications or files to free up space.
@@ -20,24 +25,29 @@ In some cases, disabling and resetting Play Store (Google Play) may help.
 If you are unable to install the app after trying the above steps, please contact the KP support bot at https://t.me/partisan_telegram_bot.
 
 **Can I expect all the functions of the app to work correctly?**
+
 No, but we make every effort to find bugs and test each version before release. We recommend that you check the features you are interested in beforehand.
 
 **How can I be sure that the app does not steal my data or do other wrong things?**
+
 The source code of the application is in the public domain, you can view it yourself and make sure it is correct or ask a programmer friend with appropriate expertise.
 
 **I trust the source code, but how can I make sure the apk matches it?**
+
 You can use the reproducible assembly instructions on the official Telegram website: https://core.telegram.org/reproducible-builds.
 We assemble using GitHub actions, the launches of which you can see at: https://github.com/wrwrabbit/Partisan-Telegram-Android/actions. During the build, the hash of the assembled application is output. You can compare it with the hash of the published apk on the Cyberpartisan channel to make sure it matches the source code on GitHub. This method is less reliable, but simpler than the first one.
 No false cod-passwords are visible in the code-password settings, and the interface there is no different from the original application?
 When you go into the code-password settings, you must enter a password. To access all settings, you need to enter the main code-password. If you enter a false passcode, the partisan settings will be hidden. This is done so that an intruder without knowledge of the main code-password cannot see the differences from the original application. If you forget the main code-password, you will have to reinstall the application.
 
 **How do I know the version of PTelegram?**
+
 If the version is lower than 2.3.3, you won't be able to check it. From version 2.3.3 onwards, you will be able to check the version at the bottom of the application's settings, next to the version of the original application. The version will not be displayed if the login has been made with a false password code.
 
 Why will the PTelegram version be displayed in settings? This nullifies the application's disguise and lets an intruder know there's a modification in front of it.
 The PTelegram version will be displayed only if the login was made with a valid passcode. If the login was made with a false passcode, the version will be hidden.
 
 **I have a suggestion to improve the app, where can I post it?**
+
 Have a look at the suggestions created here: https://github.com/wrwrabbit/Partisan-Telegram-Android/issues. Maybe someone has already proposed the idea. If not, create a new issue there too. Alternatively, you can write your suggestion to the Cyber-Partisan support bot - https://t.me/partisan_telegram_bot.
 I found a bug in an application, where should I report it?
 If the found bug is a vulnerability (helps an intruder to understand that the application is modified or allows unauthorized access to user data), report it to the tech support bot from Cyberpartisan - https://t.me/partisan_telegram_bot. Do not create a new issue, as it is publicly available, and intruders can exploit it before we post a fix. If the bug found is not a vulnerability, it is best to create a new issue here.
