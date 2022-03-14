@@ -9,6 +9,8 @@ In the original app, a timer appears after several unsuccessful attempts to ente
 
 If password protection is enabled, after 8 unsuccessful login attempts the app will reject the passcode within an hour. This does not visually change anything. So, an intruder can try to guess the passcode every 30 seconds, but even the correct set of digits will be rejected. One hour after the lockdown starts the app will allow login. If the password code is wrong, PTelegram will be locked again for an hour.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Protection_En.png)
+
 **Cleaning the cache when the app is locked**
 
 If this option is active, each time you lock the app, the cache will be cleared. This prevents an intruder from accessing photos and other data without logging into the app.
