@@ -50,6 +50,8 @@ Activating this option will delete all other false passcodes.
 A message can be set up for a false passcode, which, when received, will perform the configured action. In this way, the passcode can be activated remotely by a user who knows the message to be sent. The message can be received from any contact and in any chat room. The activation also takes place when a push notification is received.
 This function may not work correctly! The message can be received at different moments of the application or even when the application is closed. Depending on this, some actions may not be carried out or may not be carried out correctly. This must be considered during configuration.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Activator_En.png)
+
 **Login attempt limit for activation**
 
 For a false passcode, you can set the number of failed passcodes attempts after which an action is initiated.
