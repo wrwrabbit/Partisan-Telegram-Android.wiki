@@ -15,6 +15,8 @@ If password protection is enabled, after 8 unsuccessful login attempts the app w
 
 If this option is active, each time you lock the app, the cache will be cleared. This prevents an intruder from accessing photos and other data without logging into the app.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Clear_Cache_on_Lock_En.png)
+
 **Logging failed login attempts**
 
 The app stores information about failed login attempts. This can be viewed in the passcode settings under "Failed passcode attempts". "Unlock app" means that the passcode was entered when logging in to the app. "Login to passcode settings" means that the passcode was entered when you logged in to the passcode settings. If the passcode was false, the corresponding text will be shown. Information about logging in with a false passcode is always saved, even if it was possible to log in with it.
