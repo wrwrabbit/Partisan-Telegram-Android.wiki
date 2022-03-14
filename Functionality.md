@@ -1,7 +1,7 @@
 **Passcode**
 
 To start setting up the app, select Settings, then Privacy. In the "Security" section, select "Passcode". Think of and enter four digits. The "Password code" screen appears.
-<img src="https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Passcode_En.jpg" height="550" />
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Passcode_En.png)
 
 **Password guessing protection**
 
