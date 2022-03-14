@@ -20,7 +20,12 @@ If this option is active, each time you lock the app, the cache will be cleared.
 **Logging failed login attempts**
 
 The app stores information about failed login attempts. This can be viewed in the passcode settings under "Failed passcode attempts". "Unlock app" means that the passcode was entered when logging in to the app. "Login to passcode settings" means that the passcode was entered when you logged in to the passcode settings. If the passcode was false, the corresponding text will be shown. Information about logging in with a false passcode is always saved, even if it was possible to log in with it.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Log_En.png)
+
 It is possible to set up photography with the main camera, front camera or both cameras. In this case, after an unsuccessful login attempt, an entry will be added to the logbook along with the photos. To save to the gallery, a long press on the photo is required. This function may not work correctly! Sometimes a photo may not be taken or only one camera photo may be saved. This function can be dangerous! Sometimes a noise may be made during taking a photo. If the front camera is extendable, an intruder may suspect that the app has taken a photo. Ensure in advance that the function works correctly on your device!
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Foto_En.png)
 
 **False passcode**
 
