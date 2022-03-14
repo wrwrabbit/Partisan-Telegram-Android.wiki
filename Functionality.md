@@ -31,6 +31,8 @@ It is possible to set up photography with the main camera, front camera or both 
 
 To add a false passcode, open the "Passcode" screen, scroll to "False passcodes", select "Add false passcode". Think of and enter four digits. You will be taken to the 'False password code' screen. You can delete this false password code by clicking on "Delete false password code" at the bottom of the screen.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_En.png)
+
 **Clear passcode settings**
 
 If there is a chance that intruders can gain access to the real passcode, this option will prevent them from knowing what settings the false passcodes had (which messages were deleted, which channels, chats, dialogs were deleted.
