@@ -66,6 +66,8 @@ Only send SMS if there is no internet connection. If you don't know whether the 
 Add geolocation. If you select the appropriate option, geolocation will be added to the message. The option will not be available if the app has not been given permission to retrieve the location. For the sake of disguising, at the time of sending, the app does not determine the location, but uses a cached data. That is, if the user has recently opened the maps application, the location will be sent, which was at the time of opening. This means that if the maps were opened a long time ago, the geolocation will be out of date. Alternatively, the geolocation may not be added to the message at all.
 This feature can be dangerous! The sent message will not be deleted and can be seen by an intruder in a standard texting application.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Sms_En.png)
+
 **Cleaning the cache**
 
 The app saves downloaded images, videos, audio, and voice messages to the phone memory. An intruder can easily access them. To avoid this, the cache can be cleared when a false passcode is entered.
