@@ -73,9 +73,13 @@ This feature can be dangerous! The sent message will not be deleted and can be s
 The app saves downloaded images, videos, audio, and voice messages to the phone memory. An intruder can easily access them. To avoid this, the cache can be cleared when a false passcode is entered.
 This feature can lower the app's disguise. If the cache is cleared, the app will re-download user photos, chats, chat media. This can help an intruder realise that the login was with a false passcode. However, we still recommend using this feature, as the consequences of not clearing the cache could be worse.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Cache_En.png)
+
 **Cleaning the proxy list**
 
 The proxy list may contain proxy addresses that can be used to find out some information about a person. For example, if the list contains cyber partisan proxy addresses, the person may have been subscribed to the relevant channel. Clearing the proxy list can help avoid disclosure in this way. Clearing proxies is done last. This means that other network related actions (sending messages, terminating other sessions) will be performed through the proxy if it has been connected.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Proxy_En.png)
 
 **Actions for accounts**
 
