@@ -56,6 +56,8 @@ This function may not work correctly! The message can be received at different m
 
 For a false passcode, you can set the number of failed passcodes attempts after which an action is initiated.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Limit_En.png)
+
 **SMS**
 
 If a false passcode is entered, PTelegram can send an SMS to specified numbers. This function is useful if there is no internet connection while entering the passcode. For example, as was the case when the mobile Internet connection was disconnected during the Sunday marches. If the connection is still present, it is wise to use Telegram to send messages.
