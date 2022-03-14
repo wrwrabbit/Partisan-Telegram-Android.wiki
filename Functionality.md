@@ -41,9 +41,9 @@ If there is a chance that intruders can gain access to the real passcode, this o
 
 **Delete other passcode passwords**
 
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Del_passcodes_En.png)
-
 Activating this option will delete all other false passcodes.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Del_passcodes_En.png)
 
 **Activator message**
 
