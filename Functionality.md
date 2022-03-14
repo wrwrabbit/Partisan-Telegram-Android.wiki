@@ -37,7 +37,11 @@ To add a false passcode, open the "Passcode" screen, scroll to "False passcodes"
 
 If there is a chance that intruders can gain access to the real passcode, this option will prevent them from knowing what settings the false passcodes had (which messages were deleted, which channels, chats, dialogs were deleted.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Clear_passcode_En.png)
+
 **Delete other passcode passwords**
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Del_passcodes_En.png)
 
 Activating this option will delete all other false passcodes.
 
