@@ -79,10 +79,14 @@ This feature can lower the app's disguise. If the cache is cleared, the app will
 
 The proxy list may contain proxy addresses that can be used to find out some information about a person. For example, if the list contains cyber partisan proxy addresses, the person may have been subscribed to the relevant channel. Clearing the proxy list can help avoid disclosure in this way. Clearing proxies is done last. This means that other network related actions (sending messages, terminating other sessions) will be performed through the proxy if it has been connected.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Proxy_En.png)
+
 
 **Actions for accounts**
 
 To set up actions for accounts, add a false passcode or select an existing one. Scroll down the screen to "Actions for accounts". Select an account. This opens a screen where you can set the actions for the selected account when you enter a fake passcode. Different actions can be set up for each account.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_Acc_En.png)
 
 **Telegram messages**
 
