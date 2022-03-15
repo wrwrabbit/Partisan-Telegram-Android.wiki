@@ -113,6 +113,8 @@ Entering a false passcode can delete specified dialogs, chats, and channels. If 
 
  4.	Hide. Instead of deleting a conversation, chat, or channel, you can hide it. In this case, the chat will not be deleted, nor will it be logged out. Instead, it will be hidden from all lists in the app while correspondent false passcode is activated. After logging in with a valid passcode these chats will reappear in the app. This is useful if you don't want to delete or exit the chat. This setting is not secure! There is no guarantee that a chat will be hidden from all lists in the app. It may be visible in some places. If possible, it is better to use deletion than hiding.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/HideCh_En.png)
+
 **Deleting imported contacts**
 
 If a false passcode is entered, other users' contacts can be deleted.
