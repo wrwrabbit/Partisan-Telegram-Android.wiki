@@ -119,6 +119,8 @@ Entering a false passcode can delete specified dialogs, chats, and channels. If 
 
 If a false passcode is entered, other users' contacts can be deleted.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelCont_En.png)
+
 **Removing stickers**
 
 If a false passcode is entered, all sets of stickers can be deleted.
