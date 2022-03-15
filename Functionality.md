@@ -99,6 +99,8 @@ Add geolocation. If you select the appropriate option, geolocation will be added
 
 If this option is set, a false phone number will be displayed when logging in with a false passcode.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Number_Phone_En.png)
+
 **Deleting chats**
 
 Entering a false passcode can delete specified dialogs, chats, and channels. If the dialogue was a chat rather than a single user dialogue, the deletion will exit it. It is also possible to set additional deletion settings:
