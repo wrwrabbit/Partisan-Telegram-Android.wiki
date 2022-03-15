@@ -171,11 +171,15 @@ This setting is not secure! There is no guarantee that an account will be hidden
 To change the name of the chat, you need to open its page with the description, click on the button with 3 dots at the top right and select "Change chat name". The changed name will be saved locally and will have no effect on chats on other devices.
 This function is not suitable in the event of an interrogation! When unlocking with a false passcode, the original chat and channel names will be displayed. Therefore this function is not applicable in such a situation. Use deleting chats or logging out of your account in case of a false passcode instead.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ChangingNameChat_En.png)
+
 **Deactivating a chat or channel avatar**
 
 To disable the avatar of a chat you need to open its description page, click the 3 dot button on the top right and select 'Disable avatar'. Please note that if your chat does not have an avatar, you will not be able to disable it. Once disabled, the avatar will be replaced by a circle with one or two letters corresponding to the name of the chat.
 
 This function is not suitable in case of interrogation! Chat and channel avatars will not be hidden when unlocked with a false passcode. Therefore, this function is not applicable in such a situation. Use deleting chats or logging out in case of a false passcode instead.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DisableAv_En.png)
 
 **Deleting messages from chat**
 
