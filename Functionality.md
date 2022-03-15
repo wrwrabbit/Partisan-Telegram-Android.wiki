@@ -143,6 +143,8 @@ If this option is activated, the blacklist will be cleared after a false passcod
 
 If the option is activated, entering a false passcode will log you out of Telegram on other devices. If you do not have access to the phone number that your account is registered to, it is not recommended to enable session termination, as if you do, you may lose access to your account.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/EndSessions_En.jpg)
+
 **Log out of your account**
 
 If the option is activated, entering a false passcode will log you out of your Telegram account on that device. With this function, you can make some accounts hidden. They will appear in the list of accounts when you log in with a regular password. Logging in with a false password will log out of the hidden accounts and an intruder will not know of their existence. The features of this feature are like the idea of a false bottom. The only difference is that when using false bottom, there is no need to re-login to the hidden account.
@@ -160,6 +162,7 @@ The app will not allow you to hide all accounts or leave more than 3 accounts vi
 
 This setting is not secure! There is no guarantee that an account will be hidden from all lists in the app. It may be possible to spot it in some places. If possible, it is better to use account logout than hiding.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Hide_Account_En.jpg)
 
 ### Other app functionality
 
