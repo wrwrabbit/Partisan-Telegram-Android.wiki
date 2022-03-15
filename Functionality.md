@@ -93,6 +93,8 @@ To set up actions for accounts, add a false passcode or select an existing one. 
 If a false passcode is entered, a message may be sent to a Telegram contact. Once sent, the message is deleted. Deleting the chat will not prevent the message from being sent.
 Add geolocation. If you select the appropriate option, geolocation will be added to the message. The option will not be available if the app has not been given permission to retrieve the location. For disguise purposes, at the time of sending, the app does not determine the location, but uses a cached location. That is, if the user has recently opened the maps app, the geolocation that was there when it was opened will be sent. This means that if the maps were opened a long time ago, the geolocation will be out of date. Alternatively, geolocation may not be added to the message at all.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Message_En.png)
+
 **False phone number display**
 
 If this option is set, a false phone number will be displayed when logging in with a false passcode.
