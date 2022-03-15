@@ -131,16 +131,24 @@ If a false passcode is entered, all sets of stickers can be deleted.
 
 If this option is activated, logging in with a false passcode will clear the search history for chats and hashtags.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ClearSearch_En.jpg)
+
 **Clear blacklist**
 
 If this option is activated, the blacklist will be cleared after a false passcode is entered.
-End other sessions
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ClearListBlocked_En.jpg)
+
+**End other sessions**
+
 If the option is activated, entering a false passcode will log you out of Telegram on other devices. If you do not have access to the phone number that your account is registered to, it is not recommended to enable session termination, as if you do, you may lose access to your account.
 
 **Log out of your account**
 
 If the option is activated, entering a false passcode will log you out of your Telegram account on that device. With this function, you can make some accounts hidden. They will appear in the list of accounts when you log in with a regular password. Logging in with a false password will log out of the hidden accounts and an intruder will not know of their existence. The features of this feature are like the idea of a false bottom. The only difference is that when using false bottom, there is no need to re-login to the hidden account.
 This function can lower the application's disguise! If all accounts have been logged out, the initial login window will be displayed. This may help an intruder to know that a modified application is in front of him. It is highly recommended to sign out only part of the accounts. In this case the disguise is not reduced.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/LogOut_En.jpg)
 
 **Account hiding**
 
