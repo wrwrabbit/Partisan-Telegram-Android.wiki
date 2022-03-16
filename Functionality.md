@@ -195,6 +195,10 @@ For advanced deletion options, select "Advanced deletion". A dialogue box will p
 
 If you want to send a message that will be deleted after reading it, take a long press on the send message button. Next to the "Send later" and "Send silently" buttons there will be a menu item called "Delete after reading". Select it and set how much time after reading the message should be deleted. Note that the message is deleted by the app, not by the Telegram server. This means that if the app is closed, the message will not be deleted.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelReadMes_En.png)
+
 **Chat IDs**
 
 The pages of users, chats, channels display their IDs. If a false passcode is entered, they will be hidden.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ID_En.jpg)
