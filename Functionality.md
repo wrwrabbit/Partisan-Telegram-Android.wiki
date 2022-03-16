@@ -184,7 +184,12 @@ This function is not suitable in case of interrogation! Chat and channel avatars
 **Deleting messages from chat**
 
 To delete all your chat messages, you can press the 3-dot button at the top right of the chat (not in the description of the chat) and select 'Delete messages'.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMess_En.png)
+
 For advanced deletion options, select "Advanced deletion". A dialogue box will prompt you to enter the line whose occurrence will be checked in the messages. By default, the search is carried out case insensitive. To do a case-sensitive search, select the "Match case" option. To search using regular expressions, select the "Regular expression" option.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMessAd_En.png)
 
 **Self-destructing messages**
 
