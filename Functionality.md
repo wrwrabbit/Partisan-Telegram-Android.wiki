@@ -1,12 +1,12 @@
 ## Passcode
 
-To start setting up the app, select Settings, then Privacy. In the "Security" section, select "Passcode". Think of and enter four digits. The "Password code" screen appears.
+To start setting up the app, select "Settings", then "Privacy". In the "Security" section, select "Passcode". Think of and enter four digits. The "Password code" screen appears.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Passcode_En.png)
 
-### Password guessing protection
+### Brute Force Protection
 
-In the original app, a timer appears after several unsuccessful attempts to enter the passcode. The delay is 5 seconds immediately and increases after each unsuccessful attempt. The maximum delay is 30 seconds. Unfortunately, this delay may not be sufficient. To find out the numeric passcode it is necessary to pick it up continuously for 3.5 days. This is a difficult but realistic task.
+In the original app, a timer appears after several unsuccessful attempts to enter the passcode. The first delay is 5 seconds and increases after each unsuccessful attempt. The maximum delay is 30 seconds. Unfortunately, this delay may not be sufficient. To find out a digital passcode it is necessary to pick it up continuously for 3.5 days. This is a difficult but realistic task.
 
 If password protection is enabled, after 8 unsuccessful login attempts the app will reject the passcode within an hour. This does not visually change anything. So, an intruder can try to guess the passcode every 30 seconds, but even the correct set of digits will be rejected. One hour after the lockdown starts the app will allow login. If the password code is wrong, PTelegram will be locked again for an hour.
 
@@ -14,70 +14,71 @@ If password protection is enabled, after 8 unsuccessful login attempts the app w
 
 ### Cleaning the cache when the app is locked
 
-If this option is active, each time you lock the app, the cache will be cleared. This prevents an intruder from accessing photos and other data without logging into the app.
+If this option is active, each time you lock the app by pressing the lock button above the dialog list, the cache will be cleared. In this case, if the application is manually blocked, an attacker will not be able to access cached photos and other data without logging into the application. 
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Clear_Cache_on_Lock_En.png)
 
-### Logging failed login attempts
+### Logging Bad Passcode Attempts
 
-The app stores information about failed login attempts. This can be viewed in the passcode settings under "Failed passcode attempts". "Unlock app" means that the passcode was entered when logging in to the app. "Login to passcode settings" means that the passcode was entered when you logged in to the passcode settings. If the passcode was false, the corresponding text will be shown. Information about logging in with a false passcode is always saved, even if it was possible to log in with it.
+The app stores information about failed passcodee attempts. This can be viewed in the passcode settings under "Bad Passcode Attempts". "App Login" means that the passcode was entered when logging in to the app. "Settings Login" means that the passcode was entered when logging in to the passcode settings. If the passcode was fake, the corresponding text will be shown. Information about logging in with a fake passcode is always saved, even if it was possible to log in with it.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Log_En.png)
 
-It is possible to set up **photography** with the main camera, front camera or both cameras. In this case, after an unsuccessful login attempt, an entry will be added to the logbook along with the photos. To save to the gallery, a long press on the photo is required. **This function may not work correctly!** Sometimes a photo may not be taken or only one camera photo may be saved. **This function can be dangerous!** Sometimes a noise may be made during taking a photo. If the front camera is extendable, an intruder may suspect that the app has taken a photo. **Ensure in advance that the function works correctly on your device!**
+It is possible to set up **photography** with the main camera, front camera or both cameras. In this case, after an unsuccessful login attempt, an entry will be added to the log along with photos. To save to the gallery, long press the photo. **This function may not work correctly!** Sometimes a photo may not be taken or a photo from only one camera may be saved. **This function can be dangerous!** Sometimes a sound may be produced during taking a photo. If the front camera is pop-up, an intruder may suspect that the app has taken a photo. **Ensure in advance that the function works correctly on your device!**
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Foto_En.png)
 
 ## Fake passcode
 
-To add a false passcode, open the "Passcode" screen, scroll to "False passcodes", select "Add false passcode". Think of and enter four digits. You will be taken to the 'False password code' screen. You can delete this false password code by clicking on "Delete false password code" at the bottom of the screen.
+To add a fake passcode, open the "Passcode Lock" screen, scroll to "Fake passcodes", select "Add false passcode". Think of and enter four digits. You will be taken to the "Fake Passcode" screen. You can delete this fake passcode by clicking on "Delete Fake Passcode" at the bottom of the screen.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_En.png)
 
-### Clear passcode settings
+### Clear Passcode Settings After Activation
 
-If there is a chance that intruders can gain access to the real passcode, this option will prevent them from knowing what settings the false passcodes had (which messages were deleted, which channels, chats, dialogs were deleted.
+If there is a chance that intruders can gain access to the real passcode, this option will prevent them from knowing what settings the fake passcode had (which messages were deleted, which channels, chats, dialogs were deleted).
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Clear_passcode_En.png)
 
-### Delete other passcode passwords
+### Delete Other Passcodes After Activation
 
-Activating this option will delete all other false passcodes.
+Activating this option will delete all other fake passcodes.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Del_passcodes_En.png)
 
-### Activator message
+### Activation Message
 
-A message can be set up for a false passcode, which, when received, will perform the configured action. In this way, the passcode can be activated remotely by a user who knows the message to be sent. The message can be received from any contact and in any chat room. The activation also takes place when a push notification is received.
+You can setup an activation message for a fake passcode. When this message is received, the configured actions will be executed. In this way, the fake passcode can be activated remotely by a user who knows the message to be sent. The message can be received from any contact and in any chat. The activation also occurs when a push notification with the activation message is received.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Activator_En.png)
 
-**This function may not work correctly!** The message can be received at different moments of the application or even when the application is closed. Depending on this, some actions may not be carried out or may not be carried out correctly. This must be considered during configuration.
+**This function may not work correctly!** The message can be received at different moments of the application or even when the application is closed. Depending on this, some actions may not be executed or may not be executed correctly. This must be considered during configuration.
 
 ### Login attempt limit for activation
 
-For a false passcode, you can set the number of failed passcodes attempts after which an action is initiated.
+For a fake passcode, you can set the number of failed passcode attempts after which actions will be executed.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Limit_En.png)
 
 ### SMS
 
-If a false passcode is entered, PTelegram can send an SMS to specified numbers. This function is useful if there is no internet connection while entering the passcode. For example, as was the case when the mobile Internet connection was disconnected during the Sunday marches. If the connection is still present, it is wise to use Telegram to send messages.
+If a fake passcode is entered, PTelegram can send an SMS to specified numbers. This function is useful if there is no internet connection while entering the passcode. If the connection is still present, it is wise to send Telegram messages.
 
-_Only send SMS if there is no internet connection._ If you don't know whether the internet will be there when an intruder tries to unlock the app, you can activate the 'send only if no internet' option.
+_Send only if there is no internet._ If you don't know whether the internet will be there when an intruder tries to unlock the app, you can activate the 'send only if no internet' option.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Sms_En.png)
 
-_Add geolocation._ If you select the appropriate option, geolocation will be added to the message. The option will not be available if the app has not been given permission to retrieve the location. For the sake of disguising, at the time of sending, the app does not determine the location, but uses a cached data. That is, if the user has recently opened the maps application, the location will be sent, which was at the time of opening. This means that if the maps were opened a long time ago, the geolocation will be out of date. Alternatively, the geolocation may not be added to the message at all.
+_Add geolocation._ If you select this option, geolocation will be added to the message. The option will not be available if the app has not been given permission to retrieve the location. For masking purposes, at the time of sending, the app does not determine the location, but uses a cached data. That is, if the user has recently opened the maps application, the location will be sent, which was at the time of opening. This means that if the maps were opened a long time ago, the geolocation will be out of date. Also the geolocation may not be added to the message.
 
 **This feature can be dangerous!** The sent message will not be deleted and can be seen by an intruder in a standard texting application.
 
 ### Cleaning the cache
 
-The app saves downloaded images, videos, audio, and voice messages to the phone memory. An intruder can easily access them. To avoid this, the cache can be cleared when a false passcode is entered.
-**This feature can lower the app's disguise.** If the cache is cleared, the app will re-download user photos, chats, chat media. This can help an intruder realise that the login was with a false passcode. However, we still recommend using this feature, as the consequences of not clearing the cache could be worse.
+The app saves downloaded images, videos, audio, and voice messages to the phone memory. An intruder can easily access them. To avoid this, the cache can be cleared when a fake passcode is entered.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Cache_En.png)
+
+**This feature can lower the masking of the application!** If the cache is cleared, the app will re-download user photos, chats, chat media. This can help an intruder realise that the login was with a fake passcode. However, we still recommend using this feature, as the consequences of not clearing the cache could be worse.
 
 ### Cleaning the proxy list
 
@@ -156,7 +157,7 @@ If the option is activated, entering a false passcode will log you out of your T
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/LogOut_En.jpg)
 
-**This function can lower the application's disguise!** If all accounts have been logged out, the initial login window will be displayed. This may help an intruder to know that a modified application is in front of him. It is highly recommended to sign out only part of the accounts. In this case the disguise is not reduced.
+**This function can lower the masking of the application!** If all accounts have been logged out, the initial login window will be displayed. This may help an intruder to know that a modified application is in front of him. It is highly recommended to sign out only part of the accounts. In this case the disguise is not reduced.
 
 ### Account hiding
 
