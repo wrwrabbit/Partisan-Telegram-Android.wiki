@@ -16,7 +16,9 @@ There is no way for an intruder to know that it is a partisan Telegram or to byp
 
 ## I can't install the app, what should I do?
 
-First, make sure that the apk file is saved in the download and run from there. You won't be able to run it directly from the app. Secondly, make sure that the original Telegram app has been removed. You may also have a second space or similar application installed to clone and hide Telegram (knox secured folder, etc.). If this is the case, it will need to be removed from those apps as well. In some phone models, you will have to remove the second space for the app to install. If you have third-party clients (Telegram X, BGram, Telegraph, etc.) installed, there is NO need to uninstall them.
+Ьake sure that the original Telegram app has been removed. You may also have a second space or similar application installed to clone and hide Telegram (knox secured folder, etc.). If this is the case, it will need to be removed from those apps as well. In some phone models, you will have to remove the second space for the app to install. If you have third-party clients (Telegram X, BGram, Telegraph, etc.) installed, there is NO need to uninstall them.
+
+Try to save the apk file in downloads and run from there. In previous versions of the app, this was a prerequisite when upgrading. At this point, the app should update correctly without being saved in downloads.
 
 Check that there is enough free space on your phone. If necessary, remove unnecessary applications or files to free up space.
 
@@ -47,7 +49,10 @@ If the version is lower than 2.3.3, you won't be able to check it. Starting from
 
 ## Why is the PTelegram version displayed in the settings? This makes the application's masking useless and lets an intruder know there's a modification in front of it.
 
-The PTelegram version will be displayed only if the login was made with a valid passcode. If the login was made with a fake passcode, the version will be hidden.
+The PTelegram version will be displayed only if the login was made with a valid passcode. If the login was made with a fake passcode, the version will be hidden. If necessary, it can be hidden in the [Partisan Settings](#user-content-Partisan-Settings). 
+
+## Why does the app show user IDs? Can I be deanonymized on it?
+User IDs are not secret information. Yes, they are not displayed in the original application, but they can be seen in third-party applications. Police use such applications to deanonymize users. Therefore, knowing the user's id can make it easier to deanonymize it, but the partisan telegram itself does not simplify this task. If necessary, the id display can be hidden in the [Partisan Settings](#user-content-Partisan-Settings).
 
 ## I have a suggestion to improve the app, where can I write about it?
 
