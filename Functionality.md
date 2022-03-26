@@ -248,6 +248,8 @@ Alternatively, you can save the channel from its window.
 
 Saved channels are stored locally on the device and are **not** synced across apps. Channels are sorted by date of last post. You can pin some of the channels and sort them in the order you want. The number of pinned channels is not limited.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Saved_Channels_En_4.png)
+
 If you enter a fake passcode, the saved channel buttons will be hidden. If you need to clear saved channels, you must use the [Clear saved channels](#Clear-saved-channels) action. If saved channels are not used, they can be disabled in the [Partisan Settings](#Partisan-Settings).
 
 **Technical details.** Saved channels are stored as a list of usernames. For example, the Cyber Partisans channel has the username cpartisans. It is present in links like _https://t.me/cpartisans_ and _@cpartisans_. For this reason, it is not possible to save a private channel, i.e. a channel without a username. If a channel changes username or becomes private, it will disappear from the list.
