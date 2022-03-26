@@ -187,6 +187,8 @@ The main feature of the application is fake passcodes, but apart from them there
 
 Partisan Settings allow you to enable and disable additional functionality of the application. They can be found in the passcode settings. After enabling or disabling certain features, you may need to reopen the window affected by the toggled setting. Some settings, such as "Avatar Disabling", "Chat Renaming", "Saved Channels" offer to clear the data associated with them when disabling. 
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Partisan_Settings_En.png)
+
 ### Changing the name of a chat or channel
 
 To change the name of the chat, you need to open its page with the description, click on the button with 3 dots at the top right and select "Change chat name". The changed name will be saved locally and will have no effect on chats on other devices.
