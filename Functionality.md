@@ -175,11 +175,11 @@ The app will not allow you to hide all accounts or leave more than 3 accounts vi
 
 ### Clear Saved Channels
 
-When you enter a fake passcode, the [saved channels](#user-content-Saved-Channels) buttons are hidden. If it is necessary to clear the list of stored channels use the appropriate action. in this case, even after entering the real passcode, it will not be possible to know which channels have been saved.
+When you enter a fake passcode, the [saved channels](#Saved-Channels) buttons are hidden. If it is necessary to clear the list of stored channels use the appropriate action. in this case, even after entering the real passcode, it will not be possible to know which channels have been saved.
 
 # Other app functionality
 
-The main feature of the application is fake passcodes, but apart from them there are other features that increase the security and convenience of users. If necessary, such features can be disabled or enabled using [Partisan Settings](#user-content-Partisan-Settings). 
+The main feature of the application is fake passcodes, but apart from them there are other features that increase the security and convenience of users. If necessary, such features can be disabled or enabled using [Partisan Settings](#Partisan-Settings). 
 
 ### Partisan Settings
 
@@ -193,7 +193,7 @@ To change the name of the chat, you need to open its page with the description, 
 
 **This feature is not suitable for interrogation!** When unlocking with a fake passcode, the original chat and channel names will be displayed. Therefore this function is not applicable in such a situation. Use deleting chats or logging out of your account in case of a fake passcode instead.
 
-Chat rename buttons can be disabled in the [Partisan Settings](#user-content-Partisan-Settings). 
+Chat rename buttons can be disabled in the [Partisan Settings](#Partisan-Settings). 
 
 ### Deactivating a chat or channel avatar
 
@@ -203,13 +203,13 @@ To disable the avatar of a chat you need to open its description page, click the
 
 **This feature is not suitable for interrogation!** Chat and channel avatars will not be hidden when unlocked with a fake passcode. Therefore, this function is not applicable in such a situation. Use deleting chats or logging out in case of a fake passcode instead.
 
-Avatar disabling button can be disabled in the [Partisan Settings](#user-content-Partisan-Settings). 
+Avatar disabling button can be disabled in the [Partisan Settings](#Partisan-Settings). 
 
 ### Deleting messages from chat
 
 To delete all your chat messages, you can press the 3-dot button at the top right of the chat (not in the description of the chat) and select 'Delete messages'.
 
-Buttons for deleting messages from a chat can be disabled in the [Partisan Settings](#user-content-Partisan-Settings). 
+Buttons for deleting messages from a chat can be disabled in the [Partisan Settings](#Partisan-Settings). 
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMess_En.png)
 
@@ -225,7 +225,7 @@ If you want to send a message that will be deleted after reading it, take a long
 
 ### Chat IDs
 
-The pages of users, chats, channels display their IDs. If a fake passcode is entered, they will be hidden. Alternatively, they can be disabled in the [Partisan Settings](#user-content-Partisan-Settings).
+The pages of users, chats, channels display their IDs. If a fake passcode is entered, they will be hidden. Alternatively, they can be disabled in the [Partisan Settings](#Partisan-Settings).
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ID_En.jpg)
 
@@ -238,12 +238,12 @@ Alternatively, you can save the channel from its window.
 
 Saved channels are stored locally on the device and are **not** synced across apps. Channels are sorted by date of last post. You can pin some of the channels and sort them in the order you want. The number of pinned channels is not limited.
 
-If you enter a fake passcode, the saved channel buttons will be hidden. If you need to clear saved channels, you must use the [Clear saved channels](#user-content-Clear-saved-channels) action. If saved channels are not used, they can be disabled in the [Partisan Settings](#user-content-Partisan-Settings).
+If you enter a fake passcode, the saved channel buttons will be hidden. If you need to clear saved channels, you must use the [Clear saved channels](#Clear-saved-channels) action. If saved channels are not used, they can be disabled in the [Partisan Settings](#Partisan-Settings).
 
 **Technical details.** Saved channels are stored as a list of usernames. For example, the Cyber Partisans channel has the username cpartisans. It is present in links like _https://t.me/cpartisans_ and _@cpartisans_. For this reason, it is not possible to save a private channel, i.e. a channel without a username. If a channel changes username or becomes private, it will disappear from the list.
 
 ### Disable reaction to messages
-Setting react can deanonymize a public chat admin if they write anonymously. In order not to accidentally put a reaction, you can disable the ability to install them in the [Partisan Settings](#user-content-Partisan-Settings). In this case, the set reactions will be visible.
+Setting react can deanonymize a public chat admin if they write anonymously. In order not to accidentally put a reaction, you can disable the ability to install them in the [Partisan Settings](#Partisan-Settings). In this case, the set reactions will be visible.
 
 ### Action on Screen Lock
 When you lock your phone, you can set the app to minimize or close. If the application is minimized, the home screen will open when unlocking, and Telegram can be found in recent applications. This will allow you not to draw the attention of the attacker to the application. If the "Close" option is selected, when locked, the app will close and will not be available in recent apps. In addition to the main action, you can set up clearing the cache. If cache flushing is enabled, then the main activity will not run until the cache is cleared. This may slightly increase the time after which the application closes. When first activated, the time can increase significantly if the cache is too large.
