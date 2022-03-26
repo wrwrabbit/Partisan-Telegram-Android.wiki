@@ -177,7 +177,7 @@ The app will not allow you to hide all accounts or leave more than 3 accounts vi
 
 When you enter a fake passcode, the [saved channels](#Saved-Channels) buttons are hidden. If it is necessary to clear the list of stored channels use the appropriate action. in this case, even after entering the real passcode, it will not be possible to know which channels have been saved.
 
-
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Clear_Saved_Channels_En.jpg)
 
 # Other app functionality
 
