@@ -236,6 +236,8 @@ The pages of users, chats, channels display their IDs. If a fake passcode is ent
 ### Saved Channels
 You can use the "Saved channels" tab to read public channels (or chats) without subscribing.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Saved_Channels_En_1.png)
+
 In order to save a channel or chat, you need to select the channels in the dialog list and click on the corresponding item in the menu.
 
 Alternatively, you can save the channel from its window.
