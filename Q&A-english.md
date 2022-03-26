@@ -1,18 +1,18 @@
 ## Why do I need PTelegram?
 
-PTelegram will help hide data from an intruder or send a message in case of login with a fake password code.
+PTelegram will help hide data from an intruder or send a message in case of login with a fake passcode.
 
 ## How does PTelegram help in hiding data?
 
-PTelegram functionality is based on passcodes. The original Telegram also can protect the application with a passcode. Our modification allows you to additionally set up fake code passcodes. In day-to-day use, the main passcode code must be entered. If an intruder tries to unlock the app, you will need to tell him/her a fake password code, then PTelegram will be unlocked with the configured actions.
+PTelegram functionality is based on passcodes. The original Telegram also can protect the application with a passcode. Our modification allows you to additionally set up fake passcodes. In day-to-day use, the main passcode must be entered. If an intruder tries to unlock the app, you will need to tell him/her a fake passcode, then PTelegram will be unlocked with the configured actions.
 
 ## Can an intruder understand that the app is not original?
 
 A technical expert will be able to figure out that the app is modified, an ordinary security officer won't. We try to disguise the application as much as possible as the original Telegram.
 
-## What happens if an intruder changes or removes the password code in the app? Will he be able to find out that it is a partisan Telegram, or bypass the restrictions imposed by a false code-password?
+## What happens if an intruder changes or removes the passcode in the app? Will he be able to find out that it is a partisan Telegram, or bypass the restrictions imposed by a fake passcode?
 
-There is no way for an intruder to know that it is a partisan Telegram or to bypass the restrictions. Changes in such a case will only be reflected in the fake code-password, not in the original one.
+There is no way for an intruder to know that it is a partisan Telegram or to bypass the restrictions. Changes in such a case will only be reflected in the fake passcode, not in the original one.
 
 ## I can't install the app, what should I do?
 
@@ -49,10 +49,10 @@ If the version is lower than 2.3.3, you won't be able to check it. Starting from
 
 ## Why is the PTelegram version displayed in the settings? This makes the application's masking useless and lets an intruder know there's a modification in front of it.
 
-The PTelegram version will be displayed only if the login was made with a valid passcode. If the login was made with a fake passcode, the version will be hidden. If necessary, it can be hidden in the [Partisan Settings](#user-content-Partisan-Settings). 
+The PTelegram version will be displayed only if the login was made with a valid passcode. If the login was made with a fake passcode, the version will be hidden. If necessary, it can be hidden in the [Partisan Settings](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#Partisan-Settings). 
 
 ## Why does the app show user IDs? Can I be deanonymized on it?
-User IDs are not secret information. Yes, they are not displayed in the original application, but they can be seen in third-party applications. Police use such applications to deanonymize users. Therefore, knowing the user's id can make it easier to deanonymize it, but the partisan telegram itself does not simplify this task. If necessary, the id display can be hidden in the [Partisan Settings](#user-content-Partisan-Settings).
+User IDs are not secret information. Yes, they are not displayed in the original application, but they can be seen in third-party applications. Police use such applications to deanonymize users. Therefore, knowing the user's id can make it easier to deanonymize it, but the partisan telegram itself does not simplify this task. If necessary, the id display can be hidden in the [Partisan Settings](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#Partisan-Settings).
 
 ## I have a suggestion to improve the app, where can I write about it?
 
@@ -60,7 +60,7 @@ Have a look at the suggestions created here: https://github.com/wrwrabbit/Partis
 
 ## I found a bug in an application, where should I report it?
 
-If the found bug is a vulnerability (helps an intruder to understand that the application is modified or allows unauthorized access to user data), report it to the tech support bot from Cyberpartisan - https://t.me/partisan_telegram_bot. Do not create a new issue, as it is publicly available, and intruders can exploit it before we post a fix. If the bug found is not a vulnerability, it is best to create a new issue [here](https://github.com/wrwrabbit/Partisan-Telegram-Android/issues/new.
+If the found bug is a vulnerability (helps an intruder to understand that the application is modified or allows unauthorized access to user data), report it to the tech support bot from Cyberpartisan - https://t.me/partisan_telegram_bot. Do not create a new issue, as it is publicly available, and intruders can exploit it before we post a fix. If the bug found is not a vulnerability, it is best to create a new issue [here](https://github.com/wrwrabbit/Partisan-Telegram-Android/issues/new).
 
 ## I'm about to go to a protest. How do I better configure the application?
 
