@@ -262,5 +262,7 @@ Setting react can deanonymize a public chat admin if they write anonymously. In 
 ### Action on Screen Lock
 When you lock your phone, you can set the app to minimize or close. If the application is minimized, the home screen will open when unlocking, and Telegram can be found in recent applications. This will allow you not to draw the attention of the attacker to the application. If the "Close" option is selected, when locked, the app will close and will not be available in recent apps. In addition to the main action, you can set up clearing the cache. If cache flushing is enabled, then the main activity will not run until the cache is cleared. This may slightly increase the time after which the application closes. When first activated, the time can increase significantly if the cache is too large.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Action_OnScreenLock_En.png)
+
 ### Show updates
 If you disable this option, you will not be notified when new app updates are available. If "Do not show again" was selected when the update notification appeared, this setting will be disabled. In order for notifications to be shown again, you must enable this setting. 
