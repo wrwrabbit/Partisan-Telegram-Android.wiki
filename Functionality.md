@@ -257,6 +257,8 @@ If you enter a fake passcode, the saved channel buttons will be hidden. If you n
 ### Disable reaction to messages
 Setting react can deanonymize a public chat admin if they write anonymously. In order not to accidentally put a reaction, you can disable the ability to install them in the [Partisan Settings](#Partisan-Settings). In this case, the set reactions will be visible.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/React_Messages_En.jpg)
+
 ### Action on Screen Lock
 When you lock your phone, you can set the app to minimize or close. If the application is minimized, the home screen will open when unlocking, and Telegram can be found in recent applications. This will allow you not to draw the attention of the attacker to the application. If the "Close" option is selected, when locked, the app will close and will not be available in recent apps. In addition to the main action, you can set up clearing the cache. If cache flushing is enabled, then the main activity will not run until the cache is cleared. This may slightly increase the time after which the application closes. When first activated, the time can increase significantly if the cache is too large.
 
