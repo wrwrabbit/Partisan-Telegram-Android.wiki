@@ -240,6 +240,8 @@ You can use the "Saved channels" tab to read public channels (or chats) without 
 
 In order to save a channel or chat, you need to select the channels in the dialog list and click on the corresponding item in the menu.
 
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Saved_Channels_En_2.png)
+
 Alternatively, you can save the channel from its window.
 
 Saved channels are stored locally on the device and are **not** synced across apps. Channels are sorted by date of last post. You can pin some of the channels and sort them in the order you want. The number of pinned channels is not limited.
