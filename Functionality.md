@@ -30,7 +30,7 @@ It is possible to set up **photography** with the main camera, front camera or b
 
 ## Fake passcode
 
-To add a fake passcode, open the "Passcode Lock" screen, scroll to "Fake passcodes", select "Add false passcode". Think of and enter four digits. You will be taken to the "Fake Passcode" screen. You can delete this fake passcode by clicking on "Delete Fake Passcode" at the bottom of the screen.
+To add a fake passcode, open the "Passcode Lock" screen, scroll to "Fake passcodes", select "Add fake passcode". Think of and enter four digits. You will be taken to the "Fake Passcode" screen. You can delete this fake passcode by clicking on "Delete Fake Passcode" at the bottom of the screen.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_En.png)
 
@@ -177,9 +177,9 @@ The app will not allow you to hide all accounts or leave more than 3 accounts vi
 
 To change the name of the chat, you need to open its page with the description, click on the button with 3 dots at the top right and select "Change chat name". The changed name will be saved locally and will have no effect on chats on other devices.
 
-**This function is not suitable in the event of an interrogation!** When unlocking with a false passcode, the original chat and channel names will be displayed. Therefore this function is not applicable in such a situation. Use deleting chats or logging out of your account in case of a false passcode instead.
-
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ChangingNameChat_En.png)
+
+**This feature is not suitable for interrogation!** When unlocking with a fake passcode, the original chat and channel names will be displayed. Therefore this function is not applicable in such a situation. Use deleting chats or logging out of your account in case of a fake passcode instead.
 
 ### Deactivating a chat or channel avatar
 
@@ -187,7 +187,7 @@ To disable the avatar of a chat you need to open its description page, click the
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DisableAv_En.png)
 
-**This function is not suitable in case of interrogation!** Chat and channel avatars will not be hidden when unlocked with a false passcode. Therefore, this function is not applicable in such a situation. Use deleting chats or logging out in case of a false passcode instead.
+**This feature is not suitable for interrogation!** Chat and channel avatars will not be hidden when unlocked with a fake passcode. Therefore, this function is not applicable in such a situation. Use deleting chats or logging out in case of a fake passcode instead.
 
 ### Deleting messages from chat
 
@@ -195,18 +195,18 @@ To delete all your chat messages, you can press the 3-dot button at the top righ
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMess_En.png)
 
-For advanced deletion options, select "Advanced deletion". A dialogue box will prompt you to enter the line whose occurrence will be checked in the messages. By default, the search is carried out case insensitive. To do a case-sensitive search, select the "Match case" option. To search using regular expressions, select the "Regular expression" option.
+For advanced deletion options, select "Advanced deletion". A dialog box will prompt you to enter the line whose occurrence will be checked in the messages. By default, the search is carried out case insensitive. To do a case-sensitive search, select the "Match case" option. To search using regular expressions, select the "Regular expression" option.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMessAd_En.png)
 
 ### Self-destructing messages
 
-If you want to send a message that will be deleted after reading it, take a long press on the send message button. Next to the "Send later" and "Send silently" buttons there will be a menu item called "Delete after reading". Select it and set how much time after reading the message should be deleted. Note that the message is deleted by the app, not by the Telegram server. This means that if the app is closed, the message will not be deleted.
+If you want to send a message that will be deleted after reading it, take a long press on the send message button. Next to the "Schedule message" and "Send without sound" buttons there will be a menu item called "Delete as read". Select it and set how much time after reading the message should be deleted. Note that the message is deleted by the app, not by the Telegram server. This means that if the app is closed, the message will not be deleted.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelReadMes_En.png)
 
 ### Chat IDs
 
-The pages of users, chats, channels display their IDs. If a false passcode is entered, they will be hidden.
+The pages of users, chats, channels display their IDs. If a fake passcode is entered, they will be hidden.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ID_En.jpg)
