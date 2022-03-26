@@ -8,3 +8,16 @@
 [Код-пароль](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения#user-content-Код-пароль)  
 [Ложные код-пароли](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения#user-content-Ложные-код-пароли)  
 [Прочий функционал приложения](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения#user-content-Прочий-функционал-приложения)  
+
+***
+
+**[Questions and answers](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english)**  
+[What to do if the application does not install](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english#i-cant-install-the-app-what-should-i-do)  
+[Why is the partisan telegram version displayed in the app ](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english#why-is-the-ptelegram-version-displayed-in-the-settings-this-makes-the-applications-masking-useless-and-lets-an-intruder-know-theres-a-modification-in-front-of-it)  
+[Why does the app show user ids](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english#why-does-the-app-show-user-ids-can-i-be-deanonymized-on-it)  
+
+
+**[Functionality](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality)**  
+[Passcode](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#passcode)  
+[Fake passcodes](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#fake-passcode)  
+[Other app functionality](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#other-app-functionality)  
