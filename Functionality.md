@@ -8,7 +8,7 @@ To start setting up the app, select "Settings", then "Privacy". In the "Security
 
 In the original app, a timer appears after several unsuccessful attempts to enter the passcode. The first delay is 5 seconds and increases after each unsuccessful attempt. The maximum delay is 30 seconds. Unfortunately, this delay may not be sufficient. To find out a digital passcode it is necessary to pick it up continuously for 3.5 days. This is a difficult but realistic task.
 
-If password protection is enabled, after 8 unsuccessful login attempts the app will reject the passcode within an hour. This does not visually change anything. So, an intruder can try to guess the passcode every 30 seconds, but even the correct set of digits will be rejected. One hour after the lockdown starts the app will allow login. If the password code is wrong, PTelegram will be locked again for an hour.
+If password protection is enabled, after 8 unsuccessful login attempts the app will reject the passcode within an hour. This does not visually change anything. So, an intruder can try to guess the passcode every 30 seconds, but even the correct set of digits will be rejected. One hour after the locking starts the app will allow login. If the password code is wrong, PTelegram will be locked again for an hour.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Protection_En.png)
 
@@ -20,7 +20,7 @@ If this option is active, each time you lock the app by pressing the lock button
 
 ### Logging Bad Passcode Attempts
 
-The app stores information about failed passcodee attempts. This can be viewed in the passcode settings under "Bad Passcode Attempts". "App Login" means that the passcode was entered when logging in to the app. "Settings Login" means that the passcode was entered when logging in to the passcode settings. If the passcode was fake, the corresponding text will be shown. Information about logging in with a fake passcode is always saved, even if it was possible to log in with it.
+The app stores information about failed passcode attempts. This can be viewed in the passcode settings under "Bad Passcode Attempts". "App Login" means that the passcode was entered when logging in to the app. "Settings Login" means that the passcode was entered when logging in to the passcode settings. If the passcode was fake, the corresponding text will be shown. Information about logging in with a fake passcode is always saved, even if it was possible to log in with it.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Log_En.png)
 
@@ -89,85 +89,85 @@ The proxy list may contain proxy addresses that can be used to find out some inf
 
 ## Actions for accounts
 
-To set up actions for accounts, add a false passcode or select an existing one. Scroll down the screen to "Actions for accounts". Select an account. This opens a screen where you can set the actions for the selected account when you enter a fake passcode. Different actions can be set up for each account.
+To set up actions for accounts, add a fake passcode or select an existing one. Scroll down the screen to "Actions for accounts". Select an account. This opens a screen where you can set the actions for the selected account when you enter a fake passcode. Different actions can be set up for each account.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_Acc_En.png)
 
 ### Telegram messages
 
-If a false passcode is entered, a message may be sent to a Telegram contact. Once sent, the message is deleted. Deleting the chat will not prevent the message from being sent.
+If a fake passcode is entered, a message may be sent to a Telegram contact. Once sent, the message is deleted. Deleting the chat will not prevent the message from being sent.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Message_En.png)
 
-_Add geolocation._ If you select the appropriate option, geolocation will be added to the message. The option will not be available if the app has not been given permission to retrieve the location. For disguise purposes, at the time of sending, the app does not determine the location, but uses a cached location. That is, if the user has recently opened the maps app, the geolocation that was there when it was opened will be sent. This means that if the maps were opened a long time ago, the geolocation will be out of date. Alternatively, geolocation may not be added to the message at all.
+_Add geolocation._ If you select this option, geolocation will be added to the message. The option will not be available if the app has not been given permission to retrieve the location. For masking purposes, at the time of sending, the app does not determine the location, but uses a cached data. That is, if the user has recently opened the maps application, the location will be sent, which was at the time of opening. This means that if the maps were opened a long time ago, the geolocation will be out of date. Also the geolocation may not be added to the message.
 
-### False phone number display
+### Fake Phone Number
 
-If this option is set, a false phone number will be displayed when logging in with a false passcode.
+If this option is set, a fake phone number will be displayed when logging in with a fake passcode.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Number_Phone_En.png)
 
-### Deleting chats
+### Chats to Remove
 
-Entering a false passcode can delete specified dialogs, chats, and channels. If the dialogue was a chat rather than a single user dialogue, the deletion will exit it. It is also possible to set additional deletion settings:
+Entering a fake passcode can delete specified dialogs, chats, and channels. If the dialog was a chat rather than a single user dialog, the deletion will exit it. It is also possible to set additional deletion settings:
 
- 1.	Deleting a dialogue from the interlocutor. By default, dialogs in a conversation partner are not deleted. _This option applies only to conversations with users, not to chats or channels._
- 2.	Delete new messages. Once you have deleted a dialog with a user, new messages from that user will be deleted when you receive them. If you leave this option selected when deleting a chat with a Telegram service account, no login codes will be displayed in the app. Messages will not be deleted from chat partners. **This setting may lower the disguise of the app!** Deleting a chat with a Telegram service account may cause an intruder to realise that the app has been modified. Unless an intruder has information that a message is to come from the user, it is safe to leave this setting. Otherwise, it is better to disable it. _This option applies only to dialogs with users and bots, not to chats or channels._
- 3.	Delete all my messages. This option allows you to delete all the user's messages in the chat room before logging out. If messages are not deleted, an intruder may retrieve them even though you have logged out of the chat room. On the other hand, deleting all messages from a chat room may make users who are in the chat room suspicious. It is therefore worth activating this setting depending on the circumstances. _This option applies only to chats, not to user conversations or channels._
+ 1.	Deleting from Companion. By default, dialogues from a companion are not deleted.  _This option applies only to dialogs with users, not to chats or channels._
+ 2.	Delete New Messages. After deleting a dialog with a user, new messages from that user will be deleted when you receive them. If you leave this option selected for the Telegram service account, no login codes will be displayed in the app. Messages will not be deleted from chat partners. **This setting may lower the masking of the app!** Deleting a chat with the Telegram service account may cause an intruder to realise that the app has been modified. Unless an intruder has information that a message is to come from the user, it is safe to leave this setting. Otherwise, it is better to disable it. _This option applies only to dialogs with users and bots, not to chats or channels._
+ 3.	Delete All My messages. This option allows you to delete all the user's messages in a chat before logging out. If messages are not deleted, an intruder may retrieve them even though you have logged out of the chat. On the other hand, deleting all messages from a chat room may make users who are in the chat room suspicious. It is therefore worth activating this setting depending on the circumstances. _This option applies only to chats, not to user dialogs or channels._
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/RemoveCh_En.png)
 
- 4.	Hide. Instead of deleting a conversation, chat, or channel, you can hide it. In this case, the chat will not be deleted, nor will it be logged out. Instead, it will be hidden from all lists in the app while correspondent false passcode is activated. After logging in with a valid passcode these chats will reappear in the app. This is useful if you don't want to delete or exit the chat. **This setting is not secure!** There is no guarantee that a chat will be hidden from all lists in the app. It may be visible in some places. If possible, it is better to use deletion than hiding.
+ 4.	Hide. Instead of deleting a conversation, chat, or channel, you can hide it. In this case, the chat will not be deleted and it will not be exited. Instead, it will be hidden from all lists in the app while correspondent fake passcode is activated. After logging in with a valid passcode these chats will reappear in the app. This is useful if you don't want to delete or exit the chat. **This setting is not secure!** There is no guarantee that a chat will be hidden from all lists in the app. It may be visible in some places. If possible, it is better to use deletion than hiding.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/HideCh_En.png)
 
-### Deleting imported contacts
+### Deleting Synced Contacts
 
-If a false passcode is entered, other users' contacts can be deleted.
+If a fake passcode is entered, contacts with other users can be deleted.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelCont_En.jpg)
 
-### Removing stickers
+### Delete Stickers
 
-If a false passcode is entered, all sets of stickers can be deleted.
+If a fake passcode is entered, all sets of stickers can be deleted.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelSticker_En.jpg)
 
 ### Clear search history
 
-If this option is activated, logging in with a false passcode will clear the search history for chats and hashtags.
+If this option is activated, logging in with a fake passcode will clear the search history for chats and hashtags.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ClearSearch_En.jpg)
 
-### Clear blacklist
+### Clear List of Blocked Users
 
-If this option is activated, the blacklist will be cleared after a false passcode is entered.
+If this option is activated, the blacklist will be cleared after a fake passcode is entered.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ClearListBlocked_En.jpg)
 
-### End other sessions
+### Terminate Other Sessions
 
-If the option is activated, entering a false passcode will log you out of Telegram on other devices. If you do not have access to the phone number that your account is registered to, it is not recommended to enable session termination, as if you do, you may lose access to your account.
+If the option is activated, entering a fake passcode will log you out of Telegram on other devices. If you do not have access to the phone number that your account is registered to, it is not recommended to enable session termination, as in this case, you may lose access to your account.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/EndSessions_En.jpg)
 
-### Log out of your account
+### Log out
 
-If the option is activated, entering a false passcode will log you out of your Telegram account on that device. With this function, you can make some accounts hidden. They will appear in the list of accounts when you log in with a regular password. Logging in with a false password will log out of the hidden accounts and an intruder will not know of their existence. The features of this feature are like the idea of a false bottom. The only difference is that when using false bottom, there is no need to re-login to the hidden account.
+If the option is activated, entering a fake passcode will log you out of your Telegram account on this device. With this function, you can make some accounts hidden. They will appear in the list of accounts when you log in with a regular passcode. Logging in with a fake passcode will log out of the hidden accounts and an intruder will not know of their existence. This feature is similar to the idea of a double bottom. The only difference is that when using false bottom, there is no need to re-login to the hidden account.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/LogOut_En.jpg)
 
-**This function can lower the masking of the application!** If all accounts have been logged out, the initial login window will be displayed. This may help an intruder to know that a modified application is in front of him. It is highly recommended to sign out only part of the accounts. In this case the disguise is not reduced.
+**This function can lower the masking of the application!** If all accounts have been logged out, the initial login window will be displayed. This may help an intruder to know that a modified application is in front of him. It is highly recommended to sign out only part of the accounts. In this case the masking is not reduced.
 
 ### Account hiding
 
-If the option is activated, when a false passcode is entered, the selected account will be hidden from the list of available accounts. You will not receive any notifications from the hidden account.
+If the option is activated, when a fake passcode is entered, the selected account will be hidden from the list of available accounts. You will not receive any notifications from the hidden account.
 
 There must not be more than 3 accounts left visible in the app after entering the passcode. This means that if there are more than 3 accounts in the app, some of them must be set to log out or hidden. The app will automatically configure hiding for the required number of accounts. You can always change these settings yourself.
 
-The app will not allow you to hide all accounts or leave more than 3 accounts visible. In addition, it is highly undesirable to set the hiding for 3 or more accounts, as it reduces the disguise of the app.
+The app will not allow you to hide all accounts or leave more than 3 accounts visible. In addition, it is highly undesirable to set the hiding for 3 or more accounts, as it reduces the masking of the app.
 
-**This setting is not secure!** There is no guarantee that an account will be hidden from all lists in the app. It may be possible to spot it in some places. If possible, it is better to use account logout than hiding.
+**This setting is not secure!** There is no guarantee that an account will be hidden from all lists in the app. Perhaps in some places it can be seen. If possible, it is better to use account logout than hiding.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Hide_Account_En.jpg)
 
