@@ -266,3 +266,5 @@ When you lock your phone, you can set the app to minimize or close. If the appli
 
 ### Show updates
 If you disable this option, you will not be notified when new app updates are available. If "Do not show again" was selected when the update notification appeared, this setting will be disabled. In order for notifications to be shown again, you must enable this setting. 
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Show_Updates_En.jpg)
