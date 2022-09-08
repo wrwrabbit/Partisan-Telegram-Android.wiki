@@ -2,6 +2,7 @@
 [Что делать, если не устанавливается приложение](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Вопросы-и-ответы#user-content-У-меня-не-устанавливается-приложение-что-делать)  
 [Почему в приложении отображается версия партизанского телеграма](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Вопросы-и-ответы#user-content-Почему-в-настройках-отображается-версия-ptelegram-Это-обнуляет-маскировку-приложения-и-позволяет-злоумышленнику-понять-что-перед-ним-модификация)  
 [Почему в приложении отображаются id пользователей](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Вопросы-и-ответы#user-content-Почему-в-приложении-отображается-id-пользователей-Меня-могут-вычислить-по-нему)  
+[Как разрешить делать скриншоты (снимки экрана) в приложении?](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Вопросы-и-ответы#user-content-Как-разрешить-делать-скриншоты-снимки-экрана-в-приложении)  
 
 
 **[Функционал приложения](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения)**  
@@ -15,6 +16,7 @@
 [What to do if the application does not install](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english#i-cant-install-the-app-what-should-i-do)  
 [Why is the partisan telegram version displayed in the app ](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english#why-is-the-ptelegram-version-displayed-in-the-settings-this-makes-the-applications-masking-useless-and-lets-an-intruder-know-theres-a-modification-in-front-of-it)  
 [Why does the app show user ids](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english#why-does-the-app-show-user-ids-can-i-be-deanonymized-on-it)  
+[How can I allow screenshots (screen shots) in the application?](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english#how-can-i-allow-screenshots-screen-shots-in-the-application)  
 
 
 **[Functionality](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality)**  
