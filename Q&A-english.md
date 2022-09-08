@@ -47,6 +47,9 @@ When you go into the passcode settings, you must enter a passcode. To access all
 
 If the version is lower than 2.3.3, you won't be able to check it. Starting from version 2.3.3, you will be able to check the version at the bottom of the application's settings, next to the version of the original application. The version will not be displayed if the login has been made with a fake passcode.
 
+## How can I allow screenshots (screen shots) in the application?
+To allow screenshots, go to Settings > Privacy and Security > Passcode Lock and enable the "App Content in Task Switcher" option. After that, you will be able to take screenshots, but the contents of the application will be visible when switching tasks (in the list of open applications), which will slightly reduce your security. Therefore, we recommend turning this option off when it is no longer needed.
+
 ## Why is the PTelegram version displayed in the settings? This makes the application's masking useless and lets an intruder know there's a modification in front of it.
 
 The PTelegram version will be displayed only if the login was made with a valid passcode. If the login was made with a fake passcode, the version will be hidden. If necessary, it can be hidden in the [Partisan Settings](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#Partisan-Settings). 
