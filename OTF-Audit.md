@@ -46,8 +46,20 @@ Nevertheless, in Objective 1: App masking we will work with the manifest that wi
 
 _Implementation timeline: none_
 
-### Informational Findings
+### Unknown App Installation Setting
+
+Since the application, starting from version 3.0, will be disguised as a Standalone version of Telegram, this problem will no longer be relevant.
+
+_Implementation timeline: 01.12.2022_
+
+### Rooted Devices, USB Debugging
 
 The Red Team Lab report suggested some potential issues, such as Rooted Device and USB Debugging, that we should notify the user about. We plan to add security notifications similar to those that Telegram shows to check if the phone number and password are up to date. In those notifications, we will warn users of the risks such as Rooted Device, USB Debugging, lack of two-factor password, low privacy settings, and others.
+
+_Implementation timeline: Q1 2023_
+
+### Missing Domain Reference
+
+We will look into this issue in early 2023. We do not consider the issue to be serious.
 
 _Implementation timeline: Q1 2023_
