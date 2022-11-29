@@ -38,7 +38,7 @@ _Implementation timeline: 01.12.2022_
 
 ### Application Manifest Differences
 
-We could fix the manifest as suggested by Red Team Lab, but that would cause new differences in version 3.0 of the application. We decided to give users the option to set icons that correspond to the version of the application from Google Play, and not standalone, and that led to changes in the manifest, as requested.
+Regarding the manifest issue, we have come to the conclusion that we won’t be able to fix the manifest as suggested by Red Team Lab. The report suggested using the gmaps token from the official Telegram app. We investigated this issue and found out that the token is bound to the application package ID and to the hash of the app signing certificate. Since our signing certificate will be different in any case, we will not be able to use the token from the official Telegram app.
 
 We do not consider this problem serious. If the law enforcement agent is experienced enough to compare our app’s manifest with the original one, then he can use a more reliable method of detection just as well. For instance, the agent could try comparing the application's signature with the original application's signature and they will never match.
 
