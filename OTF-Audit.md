@@ -1,4 +1,4 @@
-In October 2022, OTF [published](https://www.opentech.fund/news/an-application-and-operational-security-assessment-of-partisan-telegram/) a security audit of our app. Here we give our comments on this issue and describe how we are addressing the raised issues.
+In October 2022, OTF [published](https://www.opentech.fund/news/an-application-and-operational-security-assessment-of-partisan-telegram/) a security audit of our app. Here we give our comments on this audit and describe how we are addressing the raised issues.
 
 ### Application Signing Key and Password in GitHub
 
