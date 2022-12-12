@@ -60,18 +60,6 @@ For a fake passcode, you can set the number of failed passcode attempts after wh
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Limit_En.png)
 
-### SMS
-
-If a fake passcode is entered, PTelegram can send an SMS to specified numbers. This function is useful if there is no internet connection while entering the passcode. If the connection is still present, it is wise to send Telegram messages.
-
-_Send only if there is no internet._ If you don't know whether the internet will be there when an intruder tries to unlock the app, you can activate the 'send only if no internet' option.
-
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Sms_En.png)
-
-_Add geolocation._ If you select this option, geolocation will be added to the message. The option will not be available if the app has not been given permission to retrieve the location. For masking purposes, at the time of sending, the app does not determine the location, but uses a cached data. That is, if the user has recently opened the maps application, the location will be sent, which was at the time of opening. This means that if the maps were opened a long time ago, the geolocation will be out of date. Also the geolocation may not be added to the message.
-
-**This feature can be dangerous!** The sent message will not be deleted and can be seen by an intruder in a standard texting application.
-
 ### Cleaning the cache
 
 The app saves downloaded images, videos, audio, and voice messages to the phone memory. An intruder can easily access them. To avoid this, the cache can be cleared when a fake passcode is entered.
