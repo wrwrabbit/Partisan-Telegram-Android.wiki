@@ -58,8 +58,12 @@ The Red Team Lab report suggested some potential issues, such as Rooted Device a
 
 _Implementation timeline: Q1 2023_
 
+**Upd 04.04.2029**: We added security notifications similar to those that Telegram shows to check if the phone number and password are up to date. In those notifications, we warn users of the risks such as Rooted Device, USB Debugging and others.
+
 ### Missing Domain Reference
 
 We will look into this issue in early 2023. We do not consider the issue to be serious.
 
 _Implementation timeline: Q1 2023_
+
+**Upd 04.04.2029**: We thoroughly checked that potential problem but did not find it. Perhaps the issue existed six months or a year ago, but now it is gone.
