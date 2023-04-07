@@ -202,6 +202,22 @@ When you enter a fake passcode, the [saved channels](#Saved-Channels) buttons ar
 
 The main feature of the application is fake passcodes, but apart from them there are other features that increase the security and convenience of users. If necessary, such features can be disabled or enabled using [Partisan Settings](#Partisan-Settings). 
 
+### Security issues info
+
+Partisan Telegram will notify you about some problems with the security of your account and the application as a whole. Once a month, the application will check and if problems are found, it will offer to check them in the application settings. In addition, security issues can be found in the relevant section of the privacy settings.
+
+The following issues are currently being checked:
+- The presence of Root on the device;
+- Enabled debugging via USB;
+- Disabled cloud password;
+- Low privacy settings.
+
+Security issues will disappear from the list as they are resolved. When all problems are eliminated, the offer check them will disappear from the application settings.
+
+You can ignore the problem by clicking on the cross next to it. Ignored issues will no longer appear in the list of issues, and the suggestion to review in the settings will disappear if you ignore all issues found. In order to return ignored issues back to the list, click on the button with 3 dots in the upper right corner and select "Reset Ignored Issues".
+
+_The list of security problems is intended to draw your attention to some problems if they exist, and not to convince you of your safety in the absence of them. An empty list does not mean you are safe. Always test potential problems yourself._
+
 ### Partisan Settings
 
 Partisan Settings allow you to enable and disable additional functionality of the application. They can be found in the passcode settings. After enabling or disabling certain features, you may need to reopen the window affected by the toggled setting. Some settings, such as "Avatar Disabling", "Chat Renaming", "Saved Channels" offer to clear the data associated with them when disabling. 
@@ -236,9 +252,7 @@ Buttons for deleting messages from a chat can be disabled in the [Partisan Setti
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMess_En.png)
 
-For advanced deletion options, select "Advanced deletion". A dialog box will prompt you to enter the line whose occurrence will be checked in the messages. By default, the search is carried out case insensitive. To do a case-sensitive search, select the "Match case" option. To search using regular expressions, select the "Regular expression" option.
-
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMessAd_En.png)
+For advanced deletion options, uncheck "Delete All My Messages". A dialog box will prompt you to enter the line whose occurrence will be checked in the messages. By default, the search is carried out case insensitive. To do a case-sensitive search, select the "Match case" option. To search using regular expressions, select the "Regular expression" option.
 
 ### Self-destructing messages
 
@@ -294,3 +308,8 @@ The call button can be disabled so that you do not accidentally call the interlo
 
 ### Delete messages for everyone by default
 If the option is activated, the "Delete for all"/"Also delete for the other party" checkbox will be automatically checked in the confirmation window for deleting a dialog or messages.
+
+### Google Play App Icons
+Partisan Telegram disguised as the official app downloaded from [telegram.org](https://telegram.org/android) and the app icons match that version, not the Google Play version. If you want the app to be disguised as a version of the official app from Google Play, enable the "Google Play App Icons" option in Partisan Settings.
+
+**Important!** After enabling this option, the application icon will not change everywhere and in some menus it will remain the same as it was when the application was installed, that is, without a white outline. Please note that the app cannot perfectly disguise itself as an official application, and specialists may understand that they are dealing with a modified client.
