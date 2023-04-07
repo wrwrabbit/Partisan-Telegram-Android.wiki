@@ -1,8 +1,11 @@
 ## Passcode
 
-To start setting up the app, select "Settings", then "Privacy". In the "Security" section, select "Passcode". Think of and enter four digits. The "Passcode Lock" screen appears.
+To start setting up the app, select "Settings", then "Privacy". In the "Security" section, select "Passcode". Think of and enter four digits (or click on the button in the form of 3 dots in the upper right corner, select "Use password" and enter a character set). The "Passcode Lock" screen appears.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Passcode_En.png)
+
+### Auto-lock after 1 second
+To lock the app immediately when the application is minimized, change the auto-block after 1 minute to auto-block after 1 second. If auto-lock was set to 1 second, then if you enter a fake passcode, it will change to 1 minute.
 
 ### Brute Force Protection
 
@@ -30,9 +33,12 @@ It is possible to set up **photography** with the main camera, front camera or b
 
 ## Fake passcode
 
-To add a fake passcode, open the "Passcode Lock" screen, scroll to "Fake passcodes", select "Add fake passcode". Think of and enter four digits. You will be taken to the "Fake Passcode" screen. You can delete this fake passcode by clicking on "Delete Fake Passcode" at the bottom of the screen.
+To add a fake passcode, open the "Passcode Lock" screen, scroll to "Fake passcodes", select "Add fake passcode". Think of and enter a password to be used in an emergency (or some other) situation. You will be taken to the "Fake Passcode" screen. You can delete this fake passcode by clicking on "Delete Fake Passcode" at the bottom of the screen. Fake passcodes will be in the same form as the original: either numeric (4 digits) or character (any character set).
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_En.png)
+
+### Allow login with fake passcode
+By default, a fake passcode allows you to sign in to the app, but you can change this. If the login is denied, all configured actions will be performed, but the attacker will see that the passcode he entered did not work.
 
 ### Clear Passcode Settings After Activation
 
@@ -60,6 +66,18 @@ For a fake passcode, you can set the number of failed passcode attempts after wh
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Limit_En.png)
 
+### Activation by timer
+A fake passcode can be activated by a timer after some time of inactivity. The timer starts after closing, minimizing and locking the application. The time when the phone was turned off is also counted by the timer. The timer is reset in the following cases:
+- An application was opened and it was not locked with a passcode. For example, if auto-lock has not been enabled or has not yet been triggered.
+- The application was unlocked with any passcode, including a fake one. Entering an incorrect passcode will not reset the timer.
+
+If several fake passcodes are set to activate by timer, they will be activated one by one, in ascending order of timer time. If a fake passcode is activated with a set timer (even if the activation of the passcode was not by timer, but by entering a fake passcode manually), other fake passcodes will be activated by timer only if they have more time to activate, than the current passcode.
+
+**This feature may not work properly.** The timer may not work if the app was closed when the timer expires, or if the system settings restrict app background activity. For the function to work correctly, it is recommended to disable the battery usage restrictions of the application and do not close it. It is recommended to disable the app's battery usage limits and keep it open for the feature to work properly.
+
+### Fingerprint activation
+A fake passcode can be activated when you scan your fingerprint. This feature is not available if fingerprint activation is disabled in the master passcode settings. Fingerprint activation can only be configured for one fake passcode.
+
 ### Cleaning the cache
 
 The app saves downloaded images, videos, audio, and voice messages to the phone memory. An intruder can easily access them. To avoid this, the cache can be cleared when a fake passcode is entered.
@@ -80,6 +98,11 @@ The proxy list may contain proxy addresses that can be used to find out some inf
 To set up actions for accounts, add a fake passcode or select an existing one. Scroll down the screen to "Actions for accounts". Select an account. This opens a screen where you can set the actions for the selected account when you enter a fake passcode. Different actions can be set up for each account.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_Acc_En.png)
+
+### Fake passcode backup and restore
+You can back up a fake passcode so you can restore it later. This option may be needed after reinstalling the application, switching to a new device, or deleting the passcode. The backup is a set of characters that contains the encrypted data of a fake passcode. The encryption key is the passcode itself. This backup string must be copied and stored in a safe place.
+
+To recover the fake passcode, you must click on the "Recover Fake Passcode" button, which is located under the list of fake passcodes, insert the fake passcode backup string and enter the corresponding passcode.
 
 ### Telegram messages
 
@@ -133,12 +156,6 @@ If this option is activated, the blacklist will be cleared after a fake passcode
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ClearListBlocked_En.jpg)
 
-### Terminate Other Sessions
-
-If the option is activated, entering a fake passcode will log you out of Telegram on other devices. If you do not have access to the phone number that your account is registered to, it is not recommended to enable session termination, as in this case, you may lose access to your account.
-
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/EndSessions_En.jpg)
-
 ### Log out
 
 If the option is activated, entering a fake passcode will log you out of your Telegram account on this device. With this function, you can make some accounts hidden. They will appear in the list of accounts when you log in with a regular passcode. Logging in with a fake passcode will log out of the hidden accounts and an intruder will not know of their existence. This feature is similar to the idea of a double bottom. The only difference is that when using false bottom, there is no need to re-login to the hidden account.
@@ -160,6 +177,20 @@ The app will not allow you to hide all accounts or leave more than 3 accounts vi
 **This setting is not secure!** There is no guarantee that an account will be hidden from all lists in the app. Perhaps in some places it can be seen. If possible, it is better to use account logout than hiding.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Hide_Account_En.jpg)
+
+### End sessions
+If the option is activated, entering a fake passcode will log you out of Telegram on the selected devices.
+
+The "Selected" option allows you to select specific sessions to end. If new sessions added before the fake passcode is entered, they will not end.
+The "Except selected" option allows you to select exception sessions that will not end. All other sessions will end when a fake passcode is entered. Including those that will be added after setting up a fake passcode.
+
+**Dangerous.** If you do not have access to the phone number to which the account is registered, ending all sessions may result in the loss of access to the account.
+
+### Hiding sessions
+If the option is enabled, if you enter a fake passcode, the selected sessions will not be displayed on the device from which the passcode was entered.
+
+The "Selected" option allows you to select specific sessions to hide. If new sessions added before the fake passcode is entered, they will not be hidden.
+The "Except selected" option allows you to select exception sessions that will not be hidden. All other sessions will be hidden if you enter a fake passcode. Including those that will be added after setting up a fake passcode.
 
 ### Clear Saved Channels
 
@@ -247,12 +278,19 @@ Setting react can deanonymize a public chat admin if they write anonymously. In 
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/React_Messages_En.jpg)
 
+### Cutting text about foreign agents
+By default, "Данное сообщение (материал) создано и (или) распространено иностранным средством массовой информации..." is cut out from the messages and posts of the Russian media. If necessary, this behavior can be disabled in [Partisan Settings](#Partisan-Settings).
+
 ### Action on Screen Lock
 When you lock your phone, you can set the app to minimize or close. If the application is minimized, the home screen will open when unlocking, and Telegram can be found in recent applications. This will allow you not to draw the attention of the attacker to the application. If the "Close" option is selected, when locked, the app will close and will not be available in recent apps. In addition to the main action, you can set up clearing the cache. If cache flushing is enabled, then the main activity will not run until the cache is cleared. This may slightly increase the time after which the application closes. When first activated, the time can increase significantly if the cache is too large.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Action_OnScreenLock_En.png)
 
-### Show updates
-If you disable this option, you will not be notified when new app updates are available. If "Do not show again" was selected when the update notification appeared, this setting will be disabled. In order for notifications to be shown again, you must enable this setting. 
+### Clear drafts on screen lock
+If this option is enabled, drafts will be cleared when the screen is locked.
 
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Show_Updates_En.jpg)
+### Show call button
+The call button can be disabled so that you do not accidentally call the interlocutor during a conversation. The button is disabled only in the dialog window, but remains in the user profile. When you enter a fake passcode, the call button is displayed everywhere.
+
+### Delete messages for everyone by default
+If the option is activated, the "Delete for all"/"Also delete for the other party" checkbox will be automatically checked in the confirmation window for deleting a dialog or messages.
