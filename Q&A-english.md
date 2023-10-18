@@ -14,6 +14,11 @@ A technical expert will be able to figure out that the app is modified, an ordin
 
 There is no way for an intruder to know that it is a partisan Telegram or to bypass the restrictions. Changes in such a case will only be reflected in the fake passcode, not in the original one.
 
+## I can't get the code to log into the application. What to do?
+Partisan Telegram does not send SMS with a login code. Therefore, you must log into the official Telegram application and after that get the code to enter Partisan Telegram using it.
+
+If the code does not arrive in the official application, you must wait 24 hours. After that, try again and the code will come.
+
 ## I can't install the app, what should I do?
 
 Ьake sure that the original Telegram app has been removed. You may also have a second space or similar application installed to clone and hide Telegram (knox secured folder, etc.). If this is the case, it will need to be removed from those apps as well. In some phone models, you will have to remove the second space for the app to install. If you have third-party clients (Telegram X, BGram, Telegraph, etc.) installed, there is NO need to uninstall them.
