@@ -11,7 +11,7 @@ To lock the app immediately when the application is minimized, change the auto-b
 
 In the original app, a timer appears after several unsuccessful attempts to enter the passcode. The first delay is 5 seconds and increases after each unsuccessful attempt. The maximum delay is 30 seconds. Unfortunately, this delay may not be sufficient. To find out a digital passcode it is necessary to pick it up continuously for 3.5 days. This is a difficult but realistic task.
 
-If Brute Force Protection protection is enabled, after 8 unsuccessful login attempts the app will reject the passcode within an hour. This does not visually change anything. So, an intruder can try to guess the passcode every 30 seconds, but even the correct set of digits will be rejected. One hour after the locking starts the app will allow login. If the passcode is wrong, PTelegram will be locked again for an hour.
+If Brute Force Protection protection is enabled, after 8 unsuccessful login attempts the app will reject the passcode within 15 minutes. This does not visually change anything. So, an intruder can try to guess the passcode every 30 seconds, but even the correct set of digits will be rejected. 15 minutes after the locking starts the app will allow login. If the passcode is wrong, PTelegram will be locked again for 15 minutes.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Protection_En.png)
 
