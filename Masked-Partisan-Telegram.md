@@ -1,6 +1,6 @@
 ## Bot for building a masked Partisan Telegram  
 
-[@MaskedPtgBot](https://t.me/MaskedPtgBot)is a bot that allows you to set up and create a Partisan Telegram masked as an app of your choice.  
+[@MaskedPtgBot](https://t.me/MaskedPtgBot) is a bot that allows you to set up and create a Partisan Telegram masked as an app of your choice.  
 
 ## How to work with a bot  
 
