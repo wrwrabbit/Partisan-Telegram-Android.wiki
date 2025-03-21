@@ -8,6 +8,7 @@
 **[Функционал приложения](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения)**  
 [Код-пароль](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения#user-content-Код-пароль)  
 [Ложные код-пароли](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения#user-content-Ложные-код-пароли)  
+[Замаскированный Партизанский Телеграм](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Замаскированный-Партизанский-Телеграм)  
 [Секретные группы](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Секретные-группы)  
 [Прочий функционал приложения](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения#user-content-Прочий-функционал-приложения)  
 
@@ -23,5 +24,6 @@
 **[Functionality](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality)**  
 [Passcode](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#passcode)  
 [Fake Passcodes](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#fake-passcode)  
+[Masked Partisan Telegram](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Masked-Partisan-Telegram)  
 [Secret Groups](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Secret-Groups)  
 [Other app functionality](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#other-app-functionality)  
