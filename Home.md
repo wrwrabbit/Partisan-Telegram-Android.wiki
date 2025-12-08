@@ -10,6 +10,7 @@
 [Ложные код-пароли](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения#user-content-Ложные-код-пароли)  
 [Замаскированный Партизанский Телеграм](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Замаскированный-Партизанский-Телеграм)  
 [Секретные группы](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Секретные-группы)  
+[Изменение голоса](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Изменение-голоса)  
 [Прочий функционал приложения](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Функционал-приложения#user-content-Прочий-функционал-приложения)  
 
 ***
