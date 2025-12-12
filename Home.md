@@ -27,5 +27,5 @@
 [Fake Passcodes](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#fake-passcode)  
 [Masked Partisan Telegram](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Masked-Partisan-Telegram)  
 [Secret Groups](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Secret-Groups)  
-[Voice Changing](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Voice-Changing)
+[Voice Changing](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Voice-Changing)  
 [Other app functionality](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#other-app-functionality)  
