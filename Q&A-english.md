@@ -57,10 +57,10 @@ To allow screenshots, go to Settings > Privacy and Security > Passcode Lock and 
 
 ## Why is the PTelegram version displayed in the settings? This makes the application's masking useless and lets an intruder know there's a modification in front of it.
 
-The PTelegram version will be displayed only if the login was made with a valid passcode. If the login was made with a fake passcode, the version will be hidden. If necessary, it can be hidden in the [Partisan Settings](https://github.com/wrwrabbit/Partisan-Telegram-Android-wiki/wiki/Functionality#Partisan-Settings). 
+The PTelegram version will be displayed only if the login was made with a valid passcode. If the login was made with a fake passcode, the version will be hidden. If necessary, it can be hidden in the [Partisan Settings](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#Partisan-Settings). 
 
 ## Why does the app show user IDs? Can I be deanonymized on it?
-User IDs are not secret information. Yes, they are not displayed in the original application, but they can be seen in third-party applications. Police use such applications to deanonymize users. Therefore, knowing the user's id can make it easier to deanonymize it, but the partisan telegram itself does not simplify this task. If necessary, the id display can be hidden in the [Partisan Settings](https://github.com/wrwrabbit/Partisan-Telegram-Android-wiki/wiki/Functionality#Partisan-Settings).
+User IDs are not secret information. Yes, they are not displayed in the original application, but they can be seen in third-party applications. Police use such applications to deanonymize users. Therefore, knowing the user's id can make it easier to deanonymize it, but the partisan telegram itself does not simplify this task. If necessary, the id display can be hidden in the [Partisan Settings](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#Partisan-Settings).
 
 ## I have a suggestion to improve the app, where can I write about it?
 
