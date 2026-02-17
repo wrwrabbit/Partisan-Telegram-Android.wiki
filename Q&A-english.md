@@ -84,9 +84,9 @@ If none of the APK files install, remove the official Telegram client and try in
 If you use a "second space" or an app that clones or hides Telegram (such as Knox Secure Folder), remove the original Telegram there as well. On some devices, you may need to delete the app that creates the “second space” entirely to install Partisan Telegram. You do not need to uninstall third-party Telegram clients such as Telegram X, BGram, or Telegraph.
 
 Additional steps that also may help:
-*save the APK file to the Downloads folder and install it from there;
-*make sure your phone has enough free storage;
-*disable Google Play and clear its data.
+* save the APK file to the Downloads folder and install it from there;
+* make sure your phone has enough free storage;
+* disable Google Play and clear its data.
 
 If installation still fails, contact Cyber Partisans support:
 
