@@ -11,12 +11,12 @@ While the original Telegram also allows you to protect app access with a passcod
 If you are forced to give access to the messenger, you can share a fake passcode. Beforehand, you define what should happen when this passcode is used. For example, the app can hide or remove specific chats, channels, or even entire accounts. This ensures that sensitive information stays hidden. You can learn more about this feature [here](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality).
 
 Partisan Telegram also includes other data-hiding features:
-*renaming channels;
-*disabling chat and channel avatars;
-*deleting messages immediately after reading;
-*protecting chat files from forensic analysis if someone attempts to extract messages;
-*clearing search history:
-*and other privacy-related options.
+* renaming channels;
+* disabling chat and channel avatars;
+* deleting messages immediately after reading;
+* protecting chat files from forensic analysis if someone attempts to extract messages;
+* clearing search history:
+* and other privacy-related options.
 
 ## Can an attacker understand that the app is not original?
 
@@ -63,6 +63,7 @@ Since version 3.0.12, we recommend this disguise mode because it makes the app h
 2. [Disguised as the Telegram version from Google Play](https://github.com/wrwrabbit/Partisan-Telegram-Android/releases/latest/download/PTelegram_GooglePlay.apk).
 
 With this build, Google Play shows Telegram as if you installed the original app from the store. The app icon matches the one used by the Google Play version.
+
 3. [Disguised as another smartphone app](https://youtu.be/YueD1iH8SoQ).
 
 This build lets you choose any app to imitate (for example, Calculator, Notes, Calendar, etc.).
@@ -76,7 +77,7 @@ The most common cause is a conflict with an existing Telegram installation. PTel
 So if installation fails, first try installing an APK with a different disguise mode.
 For example, if [PTelegram_GooglePlay.apk](https://github.com/wrwrabbit/Partisan-Telegram-Android/releases/latest/download/PTelegram_GooglePlay.apk) fails (disguised as the Google Play version), try installing [PTelegram.apk](https://github.com/wrwrabbit/Partisan-Telegram-Android/releases/latest/download/PTelegram.apk) (disguised as the website version).
 
-See the documentation here for more details about the differences between versions.
+See the documentation [here](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Q&A-english#what-is-the-difference-between-ptelegram-builds-with-different-disguise-modes) for more details about the differences between versions.
 
 If none of the APK files install, remove the official Telegram client and try installing PTelegram again.
 
