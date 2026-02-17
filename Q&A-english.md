@@ -10,6 +10,8 @@ While the original Telegram also allows you to protect app access with a passcod
 
 If you are forced to give access to the messenger, you can share a fake passcode. Beforehand, you define what should happen when this passcode is used. For example, the app can hide or remove specific chats, channels, or even entire accounts. This ensures that sensitive information stays hidden. You can learn more about this feature [here](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality).
 
+![alt](https://github.com/wrwrabbit/Partisan-Telegram-Android/raw/wiki_images/wiki_images/Readme.jpg)
+
 Partisan Telegram also includes other data-hiding features:
 * [renaming chats and channels](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#changing-the-name-of-a-chat-or-channel);
 * [disabling chat and channel avatars](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#deactivating-a-chat-or-channel-avatar);
