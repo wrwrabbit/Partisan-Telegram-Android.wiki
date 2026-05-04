@@ -88,6 +88,7 @@ To switch to another passcode, type it into the search bar and tap the left-faci
 You can combine Passwordless Mode with activation by timer to enable it automatically after a period of inactivity.
 
 For more details, [watch the video] (https://youtu.be/QmAwnIrnA8g).
+
 ⚠️ Important
 
 Passwordless Mode reduces suspicion but also limits your ability to protect or erase data in critical situations.
@@ -106,7 +107,7 @@ When the intruder enter this fake passcode, the app quietly performs all configu
 
 The intruder gets what appears to be your real passcode and may confirm that you’re using Partisan Telegram — but he won’t know which emergency actions were triggered.
 
-**Important:** Once you activate the fake passcode with the Overwrite Original Passcode option, you will no longer be able to use your previous real passcode to access the app.
+⚠️**Important:** Once you activate the fake passcode with the Overwrite Original Passcode option, you will no longer be able to use your previous real passcode to access the app.
 
 ### Activation Message
 
