@@ -1,7 +1,7 @@
 ## Passcode
 
 To start configuring Partisan Telegram, go to:
-Settings → Privacy and Security → Passcode Lock
+**Settings → Privacy and Security → Passcode Lock**
 
 Create and enter a four-digit code. Alternatively, tap the three dots in the corner, select Use password, and enter a custom character-based password.
 
@@ -10,19 +10,25 @@ The "Passcode Lock" screen appears. In this menu you can set up fake passcodes a
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Passcode_En.png)
 
 ### Auto-lock after 1 second
-To lock the app immediately when the application is minimized, change the auto-block after 1 minute to auto-block after 1 second. If auto-lock was set to 1 second, then if you enter a fake passcode, it will change to 1 minute.
+To lock the app immediately when you minimize it or lock your screen, change the auto-lock setting from 1 minute to 1 second.
+
+If auto-lock is set to 1 second, entering a fake passcode will switch it back to 1 minute (as in the original Telegram) to make PTelegram harder to distinguish from the official app.
 
 ### Brute Force Protection
 
-In the original app, a timer appears after several unsuccessful attempts to enter the passcode. The first delay is 5 seconds and increases after each unsuccessful attempt. The maximum delay is 30 seconds. Unfortunately, this delay may not be sufficient. To find out a digital passcode it is necessary to pick it up continuously for 3.5 days. This is a difficult but realistic task.
+In the original Telegram, the app increases the delay between passcode attempts after several failed tries, up to a maximum of 30 seconds. The delay starts at 5 seconds and increases with each failed attempt. However, a 30-second delay may not be sufficient. In practice, someone could still brute force a 4-digit code within about 3.5 days.
 
-If Brute Force Protection protection is enabled, after 8 unsuccessful login attempts the app will reject the passcode within 15 minutes. This does not visually change anything. So, an intruder can try to guess the passcode every 30 seconds, but even the correct set of digits will be rejected. 15 minutes after the locking starts the app will allow login. If the passcode is wrong, PTelegram will be locked again for 15 minutes.
+If you enable Brute Force Protection in PTelegram, the app will reject all passcode attempts for 15 minutes after 8 failed tries. The interface does not change, so it appears as if attempts continue normally. An intruder can keep trying every 30 seconds, but the app will reject even the correct code during this period.
+
+After 15 minutes, the app allows a normal unlock attempt. If the passcode is still incorrect, it blocks attempts for another 15 minutes. This cycle continues until the correct passcode is entered.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Protection_En.png)
 
-### Cleaning the cache when the app is locked
+### Clear cache on lock
 
-If this option is active, each time you lock the app by pressing the lock button above the dialog list, the cache will be cleared. In this case, if the application is manually locked, an attacker will not be able to access cached photos and other data without logging into the application. 
+If you enable this option, PTelegram clears the cache every time you lock the app using the lock button above the chat list.
+
+This ensures that the messenger locks manually and prevents access to cached photos or other data without unlocking the app. 
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Clear_Cache_on_Lock_En.png)
 
@@ -36,26 +42,71 @@ It is possible to set up **photography** with the main camera, front camera or b
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Foto_En.png)
 
-## Fake passcode
+## Fake passcodes
 
-To add a fake passcode, open the "Passcode Lock" screen, scroll to "Fake passcodes", select "Add fake passcode". Think of and enter a password to be used in an emergency (or some other) situation. You will be taken to the "Fake Passcode" screen. You can delete this fake passcode by clicking on "Delete Fake Passcode" at the bottom of the screen. Fake passcodes will be in the same form as the original: either numeric (4 digits) or character (any character set).
+To add a fake passcode, open the Passcode Lock screen and select Add Fake Passcode. Create a passcode for emergency or other specific situations.
+
+Fake passcodes can match the format of your main passcode: either a 4-digit code or an alphanumeric password.
+
+After creating a fake passcode, the Fake Passcode screen opens. In this menu you can configure actions that PTelegram will automatically perform when you enter that code (for example, hiding accounts or clearing cache). You can also change or delete the fake passcode.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_En.png)
 
 ### Allow login with fake passcode
-By default, a fake passcode allows you to sign in to the app, but you can change this. If the login is denied, all configured actions will be performed, but the attacker will see that the passcode he entered did not work.
+By default, a fake passcode unlocks the app. You can disable this behavior.
+
+If you disable login, PTelegram still performs all configured actions, but the app shows that the passcode is incorrect.
 
 ### Clear Passcode Settings After Activation
 
-If there is a chance that intruders can gain access to the real passcode, this option will prevent them from knowing what settings the fake passcode had (which messages were deleted, which channels, chats, dialogs were deleted).
+If someone may gain access to your real passcode, enable this option to prevent them from discovering how your fake passcodes were configured (for example, which chats or messages were set to be deleted).
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Clear_passcode_En.png)
 
 ### Delete Other Passcodes After Activation
 
-Activating this option will delete all other fake passcodes.
+When this option is enabled, entering this fake passcode automatically removes all other fake passcodes.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Del_passcodes_En.png)
+
+### Passwordless Mode
+
+Many users set a lock on their device but not on individual apps. A passcode in Telegram may therefore raise suspicion. Passwordless Mode helps the app appear as if it does not use a passcode at all.
+
+If you enable this option, PTelegram runs in fake passcode mode by default, you won't have to enter the passcode to log in to the app. 
+
+To activate Passwordless Mode:
+* enable the Passwordless Mode option in the Fake Passcode settings;
+* unlock the app using that fake passcode.
+
+In this mode the app looks like a regular Telegram client without a passcode, while still applying all actions configured for that fake passcode (for example, hiding selected chats or channels).
+
+To switch to another passcode, type it into the search bar and tap the left-facing arrow:
+* entering the real passcode restores the normal mode;
+* entering another fake passcode triggers its configured actions.
+
+You can combine Passwordless Mode with activation by timer to enable it automatically after a period of inactivity.
+
+For more details, [watch the video] (https://youtu.be/QmAwnIrnA8g).
+⚠️ Important
+
+Passwordless Mode reduces suspicion but also limits your ability to protect or erase data in critical situations.
+
+If someone gains access to a device while Passwordless Mode is active, they can open the app immediately without entering a passcode. In that case, you will not be able to trigger protective actions (such as logging out or deleting chats) using the fake passcode.
+
+Depending on the situation, Passwordless Mode may either improve safety or reduce it — use it carefully.
+
+### Overwrite Original Passcode
+
+This option lets you pretend like you entered your real passcode instead of a fake one.
+
+It can be useful in high-risk situations when for some reasons you can’t hide the fact that you’re using Partisan Telegram. For example, if someone has known you’re using this modified version and forces you to use your real passcode, you can give him the fake passcode with this option enabled.
+
+When the intruder enter this fake passcode, the app quietly performs all configured actions (for example, deleting selected chats or channels). At the same time, the fake passcode disappears from the list and becomes the new real passcode. The app behaves as if you unlocked it with the original passcode.
+
+The intruder gets what appears to be your real passcode and may confirm that you’re using Partisan Telegram — but he won’t know which emergency actions were triggered.
+
+**Important:** Once you activate the fake passcode with the Overwrite Original Passcode option, you will no longer be able to use your previous real passcode to access the app.
 
 ### Activation Message
 
