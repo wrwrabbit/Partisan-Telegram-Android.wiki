@@ -1,6 +1,11 @@
 ## Passcode
 
-To start setting up the app, select "Settings", then "Privacy". In the "Security" section, select "Passcode". Think of and enter four digits (or click on the button in the form of 3 dots in the upper right corner, select "Use password" and enter a character set). The "Passcode Lock" screen appears.
+To start configuring Partisan Telegram, go to:
+Settings → Privacy and Security → Passcode Lock
+
+Create and enter a four-digit code. Alternatively, tap the three dots in the corner, select Use password, and enter a custom character-based password.
+
+The "Passcode Lock" screen appears. In this menu you can set up fake passcodes and configure additional Partisan Telegram features.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Passcode_En.png)
 
