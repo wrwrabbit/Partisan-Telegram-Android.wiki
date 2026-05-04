@@ -89,7 +89,7 @@ You can combine Passwordless Mode with activation by timer to enable it automati
 
 For more details, [watch the video] (https://youtu.be/QmAwnIrnA8g).
 
-⚠️ Important
+⚠️ **Important**
 
 Passwordless Mode reduces suspicion but also limits your ability to protect or erase data in critical situations.
 
