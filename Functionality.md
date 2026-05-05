@@ -111,26 +111,43 @@ The intruder gets what appears to be your real passcode and may confirm that you
 
 ### Activation Message
 
-You can setup an activation message for a fake passcode. When this message is received, the configured actions will be executed. In this way, the fake passcode can be activated remotely by a user who knows the message to be sent. The message can be received from any contact and in any chat. The activation also occurs when a push notification with the activation message is received.
+You can activate a fake passcode (along with all its configured actions) by receiving a predefined activation message.
+
+This means any Telegram user who knows the message can trigger it remotely. They only need to send the message in any private or group chat that your account can access. The message does not need to be addressed to you directly — your account just needs to be a member of the chat.
+
+Choose a message that cannot be sent accidentally. Share it only with trusted people who can react quickly in an emergency.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Activator_En.png)
 
-**This function may not work correctly!** The message can be received at different moments of the application or even when the application is closed. Depending on this, some actions may not be executed or may not be executed correctly. This must be considered during configuration.
+⚠️**This feature may not work correctly!** The app may receive the message at different times — while running or even when closed. Depending on the timing, some actions may not run or may not complete correctly. Keep this in mind when configuring the feature.
 
-### Login attempt limit for activation
+### Bad Login Tries for Activation
 
-For a fake passcode, you can set the number of failed passcode attempts after which actions will be executed.
+You can configure a fake passcode to activate after a specific number of failed passcode attempts.
+
+Once the limit is reached, the app triggers the configured emergency actions (for example, deleting selected chats or channels).
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Limit_En.png)
 
 ### Activation by timer
-A fake passcode can be activated by a timer after some time of inactivity. The timer starts after closing, minimizing and locking the application. The time when the phone was turned off is also counted by the timer. The timer is reset in the following cases:
-- An application was opened and it was not locked with a passcode. For example, if auto-lock has not been enabled or has not yet been triggered.
-- The application was unlocked with any passcode, including a fake one. Entering an incorrect passcode will not reset the timer.
+A fake passcode can activate automatically after a period of inactivity.
 
-If several fake passcodes are set to activate by timer, they will be activated one by one, in ascending order of timer time. If a fake passcode is activated with a set timer (even if the activation of the passcode was not by timer, but by entering a fake passcode manually), other fake passcodes will be activated by timer only if they have more time to activate, than the current passcode.
+The timer starts when you close, minimize, or lock the app. It also continues running while the device is turned off.
 
-**This feature may not work properly.** The timer may not work if the app was closed when the timer expires, or if the system settings restrict app background activity. For the function to work correctly, it is recommended to disable the battery usage restrictions of the application and do not close it. It is recommended to disable the app's battery usage limits and keep it open for the feature to work properly.
+The timer resets when:
+* you open the app and it is not locked with a passcode (for example, if auto-lock is disabled or hasn’t triggered yet);
+* you unlock the app with any passcode, including a fake one.
+
+Entering an incorrect passcode does not reset the timer.
+
+If multiple fake passcodes use activation by timer, the app triggers them in order, starting with the shortest timer.
+
+If a fake passcode with a timer is already active (even if you activated it manually), other fake passcodes will only trigger if their timer duration is longer than the current one.
+
+⚠️ **This feature may not work correctly!**
+The timer may fail if the app is closed when it expires or if system settings restrict background activity. For best results, disable battery restrictions for the app and avoid closing it.
+
+Use this feature as a backup in case you cannot enter the fake passcode manually.
 
 ### Fingerprint activation
 A fake passcode can be activated when you scan your fingerprint. This feature is not available if fingerprint activation is disabled in the master passcode settings. Fingerprint activation can only be configured for one fake passcode.
