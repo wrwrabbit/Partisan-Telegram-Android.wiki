@@ -85,9 +85,9 @@ To switch to another passcode, type it into the search bar and tap the left-faci
 * entering the real passcode restores the normal mode;
 * entering another fake passcode triggers its configured actions.
 
-You can combine Passwordless Mode with [activation by timer] (https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#activation-by-timer) to enable it automatically after a period of inactivity.
+You can combine Passwordless Mode with [activation by timer](https://github.com/wrwrabbit/Partisan-Telegram-Android/wiki/Functionality#activation-by-timer) to enable it automatically after a period of inactivity.
 
-For more details, [watch the video] (https://youtu.be/QmAwnIrnA8g).
+For more details, [watch the video](https://youtu.be/QmAwnIrnA8g).
 
 ⚠️ **Important**
 
