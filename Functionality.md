@@ -150,26 +150,59 @@ The timer may fail if the app is closed when it expires or if system settings re
 Use this feature as a backup in case you cannot enter the fake passcode manually.
 
 ### Fingerprint activation
-A fake passcode can be activated when you scan your fingerprint. This feature is not available if fingerprint activation is disabled in the master passcode settings. Fingerprint activation can only be configured for one fake passcode.
+You can activate a fake passcode using a fingerprint scan.
 
-### Cleaning the cache
+This feature is unavailable if fingerprint authentication is disabled in your device settings. You can assign fingerprint activation to only one fake passcode.
 
-The app saves downloaded images, videos, audio, and voice messages to the phone memory. An intruder can easily access them. To avoid this, the cache can be cleared when a fake passcode is entered.
+### Clear Telegram Cache
+
+By default, the app stores downloaded images, videos, audio, and voice messages on your device. Someone who gains access to your phone can easily retrieve this data.
+
+To prevent this, PTelegram can automatically clear the cache when you enter the fake passcode.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Cache_En.png)
 
-**This feature can lower the masking of the application!** If the cache is cleared, the app will re-download user photos, chats, chat media. This can help an intruder realise that the login was with a fake passcode. However, we still recommend using this feature, as the consequences of not clearing the cache could be worse.
+⚠️**This feature can lower the app’s disguise!** After clearing the cache, the app will re-download media from chats, which may raise suspicion.
 
-### Cleaning the proxy list
+**However**, if you disable automatic media downloads in Telegram settings, this behavior becomes less noticeable, since media won’t download unless you trigger it manually.
 
-The proxy list may contain proxy addresses that can be used to find out some information about a person. For example, if the list contains cyber partisan proxy addresses, the person may have been subscribed to the relevant channel. Clearing the proxy list can help avoid disclosure in this way. Clearing proxies is done last. This means that other network related actions (sending messages, terminating other sessions) will be performed through the proxy if it has been connected.
+### Clear Proxies
+
+Your proxy list may contain server addresses that can be used to find out some information about you. For example, if it includes Cyber Partisans proxies, it may indicate that you follow related channels.
+
+Clearing the proxy list helps prevent this type of disclosure.
+
+The app clears proxies last. This means any network-related actions (such as sending messages or terminating sessions) will still use the proxy if it has been connected.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Proxy_En.png)
 
+### Backup Fake Passcode
 
-## Actions for accounts
+You can create a backup of a fake passcode and restore it later. This is useful after reinstalling the app, switching devices, or deleting passcodes.
 
-To set up actions for accounts, add a fake passcode or select an existing one. Scroll down the screen to "Actions for accounts". Select an account. This opens a screen where you can set the actions for the selected account when you enter a fake passcode. Different actions can be set up for each account.
+The backup is a string containing encrypted data for the fake passcode. The fake passcode itself serves as the encryption key.
+
+Make sure to copy and store this backup string in a secure place.
+
+To restore the fake passcode:
+* tap **Restore Fake Passcode** (below the Fake Passcodes list);
+* paste the backup string;
+* enter the fake passcode.
+
+
+## Account-specific Actions
+
+In Partisan Telegram, you can configure different emergency actions for each account.
+
+For example, you can hide one account while deleting selected chats in another.
+
+To set account-specific actions up:
+* create or select a fake passcode,
+* open the Fake Passcode menu,
+* scroll to Account-specific Actions,
+* select an account.
+
+You’ll see a screen where you can configure actions that will run when you enter that fake passcode.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/FakePasscode_Acc_En.png)
 
@@ -178,33 +211,50 @@ You can back up a fake passcode so you can restore it later. This option may be 
 
 To recover the fake passcode, you must click on the "Recover Fake Passcode" button, which is located under the list of fake passcodes, insert the fake passcode backup string and enter the corresponding passcode.
 
-### Telegram messages
+### Send Telegram messages
 
-If a fake passcode is entered, a message may be sent to a Telegram contact. Once sent, the message is deleted. Deleting the chat will not prevent the message from being sent.
+When you enter a fake passcode, the app can send a message to a selected Telegram contact.
+
+After sending, the app deletes the message from your account. Even if you delete the chat, it will not prevent the message from being sent.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Message_En.png)
 
-_Add geolocation._ If you select this option, geolocation will be added to the message. The option will not be available if the app has not been given permission to retrieve the location. For masking purposes, at the time of sending, the app does not determine the location, but uses a cached data. That is, if the user has recently opened the maps application, the location will be sent, which was at the time of opening. This means that if the maps were opened a long time ago, the geolocation will be out of date. Also the geolocation may not be added to the message.
+_Add Geolocation._ 
+
+If you enable this option, the message will include your location. The feature requires location permissions.
+
+To maintain disguise, the app does not fetch your live location at the moment of sending. Instead, it uses a cached location value. For example, if you recently opened a maps app, it will send that last known location.
+
+If you haven’t used a maps app recently, the location may be outdated or not included at all.
 
 ### Fake Phone Number
 
-If this option is set, a fake phone number will be displayed when logging in with a fake passcode.
+If you enable this option, the app will show the fake phone number (which you define in settings) when you log in using a fake passcode.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Number_Phone_En.png)
 
-### Chats to Remove
+### Chats to Remove and Hide
 
-Entering a fake passcode can delete specified dialogs, chats, and channels. If the dialog was a chat rather than a single user dialog, the deletion will exit it. It is also possible to set additional deletion settings:
+When you enter a fake passcode, the app can delete or hide chats and channels you’ve preselected. If you remove a group chat from your chat list, your account will automatically leave that group first.
 
- 1.	Deleting from Companion. By default, dialogues from a companion are not deleted.  _This option applies only to dialogs with users, not to chats or channels._
- 2.	Delete New Messages. After deleting a dialog with a user, new messages from that user will be deleted when you receive them. If you leave this option selected for the Telegram service account, no login codes will be displayed in the app. Messages will not be deleted from chat partners. **This setting may lower the masking of the app!** Deleting a chat with the Telegram service account may cause an intruder to realise that the app has been modified. Unless an intruder has information that a message is to come from the user, it is safe to leave this setting. Otherwise, it is better to disable it. _This option applies only to dialogs with users and bots, not to chats or channels._
- 3.	Delete All My messages. This option allows you to delete all the user's messages in a chat before logging out. If messages are not deleted, an intruder may retrieve them even though you have logged out of the chat. On the other hand, deleting all messages from a chat room may make users who are in the chat room suspicious. It is therefore worth activating this setting depending on the circumstances. _This option applies only to chats, not to user dialogs or channels._
+For each selected chat or channel, you can configure deletion or hiding settings by tapping the gear icon on the right side of the screen:
+1. _Delete from Companion._
+If you enable this option, entering the fake passcode will delete the conversation not only for you, but also for the other participant. This option is only available for private chats.
+2. _Delete New Messages._
+After deleting a dialog with a user, any new incoming messages from that user will be automatically removed from your account (but not from the sender’s side). This setting applies to private chats and bots, but not to group chats or channels.
+**Warning!** If you enable this option for the Telegram service chat, new login codes will no longer appear in the app. This may alert an intruder to realise that the app has been modified if he try to log into your account on another device and notice that the authorization code does not arrive in the Telegram service chat on your phone.
+3. _Delete All My Messages._
+If you enable this option, the app will automatically delete all of your messages in the chat before leaving it. If you haven't done this, an intruder could [export your account data](https://t.me/cpartisans_security/490) and still access your messages even after the account has left the chat. This option applies only to group chats, not private conversations or channels.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/RemoveChat_En.png)
 
- 4.	Hide. Instead of deleting a conversation, chat, or channel, you can hide it. In this case, the chat will not be deleted and it will not be exited. Instead, it will be hidden from all lists in the app while correspondent fake passcode is activated. After logging in with a valid passcode these chats will reappear in the app. This is useful if you don't want to delete or exit the chat. **This setting is not secure!** There is no guarantee that a chat will be hidden from all lists in the app. It may be visible in some places. If possible, it is better to use deletion than hiding.
+4. _Hide._
+Instead of deleting a chat or channel, you can hide it. Hidden chats will reappear once you log in with the real passcode.
+**Important:** We cannot guarantee that the hidden chat will disappear from every part of the app. In some places, it may still be visible. Whenever possible, we recommend deleting chats instead of hiding them.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/HideCh_En.png)
+
+Strict hiding reduces the chances of the hidden chat (or channel) being discovered, but it also makes the chat less convenient to use. For example, messages received while the chat was hidden may not appear after you enter the real passcode.
 
 ### Deleting Synced Contacts
 
