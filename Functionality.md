@@ -256,39 +256,65 @@ Instead of deleting a chat or channel, you can hide it. Hidden chats will reappe
 
 Strict hiding reduces the chances of the hidden chat (or channel) being discovered, but it also makes the chat less convenient to use. For example, messages received while the chat was hidden may not appear after you enter the real passcode.
 
+### Sessions to Terminate 
+
+In this menu you can choose which sessions will be logged out automatically when the fake passcode is entered.
+
+Select specific sessions, tap **“Selected”**, and decide what should happen in an emergency: log them out or keep them active (and log out all others).
+
+⚠️**Warning!** If you no longer have access to the phone number linked to your account, logging out of all sessions may permanently lock you out.
+
+### Sessions to Hide
+
+When you enable this option, the app hides the selected sessions from Privacy and Security → Devices after you enter the fake passcode.
+
+Select the sessions you want, tap **“Selected”**, and choose whether to hide them or leave them visible (and hide all others).
+
 ### Deleting Synced Contacts
 
-If a fake passcode is entered, contacts with other users can be deleted.
+When you enter a fake passcode, the app deletes all contacts saved in your account.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelCont_En.jpg)
 
 ### Delete Stickers
 
-If a fake passcode is entered, all sets of stickers can be deleted.
+When you enter a fake passcode, the app removes all installed sticker packs.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelSticker_En.jpg)
 
 ### Clear search history
 
-If this option is activated, logging in with a fake passcode will clear the search history for chats and hashtags.
+When you enable this option and enter the fake passcode, the app clears your search history, including all keywords you’ve entered in the search bar.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ClearSearch_En.jpg)
 
 ### Clear List of Blocked Users
 
-If this option is activated, the blacklist will be cleared after a fake passcode is entered.
+When you enable this option and enter the fake passcode, the app clears the Blocked Users's list in the "Privacy and Security" menu.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ClearListBlocked_En.jpg)
 
+### Clear Saved Channels
+
+When you enter the fake passcode, the app automatically hides the Saved Channels button, regardless of your settings. Enable this option, if you also want to clear the saved channels list — so no one can see which channels you saved even after entering the real passcode.
+
+### Clear Drafts
+
+A draft is the text you type in a chat before sending it. If you don’t send a message, you can come back and continue editing it later.
+
+When you enable Clear Drafts and enter the fake passcode, the app clears all drafts.
+
 ### Log out
 
-If the option is activated, entering a fake passcode will log you out of your Telegram account on this device. With this function, you can make some accounts hidden. They will appear in the list of accounts when you log in with a regular passcode. Logging in with a fake passcode will log out of the hidden accounts and an intruder will not know of their existence. This feature is similar to the idea of a double bottom. The only difference is that when using false bottom, there is no need to re-login to the hidden account.
+Enable this option if you want the app to log out of the selected account automatically when you enter the fake passcode.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/LogOut_En.jpg)
 
-**This function can lower the masking of the application!** If all accounts have been logged out, the initial login window will be displayed. This may help an intruder to know that a modified application is in front of him. It is highly recommended to sign out only part of the accounts. In this case the masking is not reduced.
+⚠️**Warning!** If you configure the app to log out of all accounts, it will show the initial login screen. This may signal to an intruder that the app has been modified. We recommend keeping at least one account visible.
 
-**This feature will not be enabled when you re-login to your account!** If you log out of your account (due to the activation of a fake passcode or manually) and log in again, you will need to re-enable this option and other passcode settings for the account. 
+~~This feature will not remain enabled after logging back in! If you log out (either manually or via a fake passcode) and then log back in, you will need to enable this option and other passcode settings again.~~
+
+Starting from version 2.19.19, the app preserves all passcode settings after logout. See Restoring fake passcode settings after logout for details.
 
 ### Account hiding
 
