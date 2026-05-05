@@ -316,15 +316,17 @@ Enable this option if you want the app to log out of the selected account automa
 
 Starting from version 2.19.19, the app preserves all passcode settings after logout. See Restoring fake passcode settings after logout for details.
 
-### Account hiding
+### Hide Account
 
-If the option is activated, when a fake passcode is entered, the selected account will be hidden from the list of available accounts. You will not receive any notifications from the hidden account.
+Enable this option if you want the app to automatically hide the selected account when you enter the fake passcode. The app will also stop sending notifications from that hidden profile.
 
-There must not be more than 3 accounts left visible in the app after entering the passcode. This means that if there are more than 3 accounts in the app, some of them must be set to log out or hidden. The app will automatically configure hiding for the required number of accounts. You can always change these settings yourself.
+In the official Telegram app, you can keep up to 3 accounts logged in at the same time (or up to 4 for Premium). PTelegram lets you keep up to 30 accounts logged in at the same time. However, when you enter a fake passcode, the app reverts to the original Telegram limits and automatically hides any accounts beyond this limit. You can choose accounts the app should hide automatically.
 
-The app will not allow you to hide all accounts or leave more than 3 accounts visible. In addition, it is highly undesirable to set the hiding for 3 or more accounts, as it reduces the masking of the app.
+The app won’t let you hide all accounts or keep more than 3 accounts visible (4 for Premium).
 
-**This setting is not secure!** There is no guarantee that an account will be hidden from all lists in the app. Perhaps in some places it can be seen. If possible, it is better to use account logout than hiding.
+Strict hiding reduces the chance that someone will discover the hidden account, but it also makes it less convenient to use. For example, after you enter the real passcode, the app may not show messages that arrived while the account was hidden.
+
+**This setting is not fully secure!** The app cannot guarantee that it will hide the account everywhere. Someone may still notice it in certain parts of the interface. Whenever possible, use logout instead of hiding.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Hide_Account_En.jpg)
 
@@ -348,97 +350,128 @@ When you enter a fake passcode, the [saved channels](#Saved-Channels) buttons ar
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Clear_Saved_Channels_En.jpg)
 
-# Other app functionality
+### Restoring Fake Passcode Settings After Logout
 
-The main feature of the application is fake passcodes, but apart from them there are other features that increase the security and convenience of users. If necessary, such features can be disabled or enabled using [Partisan Settings](#Partisan-Settings). 
+If you log out of an account (either manually or by triggering the fake passcode), the app keeps that account’s fake passcode settings. In the passcode settings, it will label such a profile as a **“Left Account.”** When you log back in, the app restores all fake passcode settings for that account.
 
-### Security issues info
+If you want to remove those settings, tap **“Left Account”** and confirm deletion. The app will remove that account from the list.
 
-Partisan Telegram will notify you about some problems with the security of your account and the application as a whole. Once a month, the application will check and if problems are found, it will offer to check them in the application settings. In addition, security issues can be found in the relevant section of the privacy settings.
+If you enable **“Clear Passcode Settings After Activation”** together with “Log out” of account in a fake passcode configuration, the app will delete all settings for that account and won’t create a **“Left Account”** entry.
 
-The following issues are currently being checked:
-- The presence of Root on the device;
-- Enabled debugging via USB;
-- Disabled cloud password;
-- Low privacy settings.
+# Other App Features
 
-Security issues will disappear from the list as they are resolved. When all problems are eliminated, the offer check them will disappear from the application settings.
+The main difference between PTelegram and the official Telegram app is the ability to create and configure fake passcodes for different scenarios (especially emergency situations). In addition, the app includes other features that improve security and usability. You can enable or disable them in [Partisan Settings](#Partisan-Settings). 
 
-You can ignore the problem by clicking on the cross next to it. Ignored issues will no longer appear in the list of issues, and the suggestion to review in the settings will disappear if you ignore all issues found. In order to return ignored issues back to the list, click on the button with 3 dots in the upper right corner and select "Reset Ignored Issues".
+### Security Issue Notifications
 
-_The list of security problems is intended to draw your attention to some problems if they exist, and not to convince you of your safety in the absence of them. An empty list does not mean you are safe. Always test potential problems yourself._
+PTelegram notifies you about certain security issues related to your account and the app. Once a month, the app runs a check and, if it finds any issues, prompts you to review them in the Settings screen.
+
+The app checks for the following issues:
+* the device has root access;
+* enabled debugging via USB;
+* disabled cloud password for your account;
+* low privacy settings.
+
+If the app detects any issues, it adds a new **“Security Issues”** section in Settings with a **“View Issues”** button.
+
+You can also open this list from Privacy and **Security → Security Issues**.
+
+As you fix issues, the app removes them from the list.
+
+You can ignore any issue by tapping the ✕ next to it in the **"Security Issues"** section. After that, the app stops showing that issue in the list. If you dismiss all issues, the prompt in Settings will disappear. To restore the full list, tap the three-dot menu in the top-right corner of the **"Security Issues"** screen and select **“Restore Ignored Issues.”**
+
+_This list highlights potential weaknesses — it does not guarantee your safety. Even if the list is empty, you should still review your security setup by yourself._
 
 ### Partisan Settings
 
-Partisan Settings allow you to enable and disable additional functionality of the application. They can be found in the passcode settings. After enabling or disabling certain features, you may need to reopen the window affected by the toggled setting. Some settings, such as "Avatar Disabling", "Chat Renaming", "Saved Channels" offer to clear the data associated with them when disabling. 
+Partisan Settings let you enable or disable additional app features. You can find them in the **"Passcode Lock"** menu.
+
+After you toggle certain options, you may need to reopen the affected screen for the changes to take effect.
+
+When you disable some features — such as **Avatar Disabling, Chat Renaming** or **Saved Channels** — the app may prompt you to clear related data.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Partisan_Settings_En.png)
 
-### Changing the name of a chat or channel
+### Displaying the PTelegram Version
 
-To change the name of the chat, you need to open its page with the description, click on the button with 3 dots at the top right and select "Change chat name". The changed name will be saved locally and will have no effect on chats on other devices.
+By default, the bottom of the Settings screen shows both the original app version and the PTelegram version.
 
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ChangingNameChat_En.png)
-
-**This feature is not suitable for interrogation!** When unlocking with a fake passcode, the original chat and channel names will be displayed. Therefore this function is not applicable in such a situation. Use deleting chats or logging out of your account in case of a fake passcode instead.
-
-Chat rename buttons can be disabled in the [Partisan Settings](#Partisan-Settings). 
-
-### Deactivating a chat or channel avatar
-
-To disable the avatar of a chat you need to open its description page, click the 3 dot button on the top right and select 'Disable avatar'. Please note that if your chat does not have an avatar, you will not be able to disable it. Once disabled, the avatar will be replaced by a circle with one or two letters corresponding to the name of the chat.
-
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DisableAv_En.png)
-
-**This feature is not suitable for interrogation!** Chat and channel avatars will not be hidden when unlocked with a fake passcode. Therefore, this function is not applicable in such a situation. Use deleting chats or logging out in case of a fake passcode instead.
-
-Avatar disabling button can be disabled in the [Partisan Settings](#Partisan-Settings). 
-
-### Deleting messages from chat
-
-To delete all your chat messages, you can press the 3-dot button at the top right of the chat (not in the description of the chat) and select 'Delete messages'.
-
-Buttons for deleting messages from a chat can be disabled in the [Partisan Settings](#Partisan-Settings). 
-
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMess_En.png)
-
-For advanced deletion options, uncheck "Delete All My Messages". A dialog box will prompt you to enter the line whose occurrence will be checked in the messages. By default, the search is carried out case insensitive. To do a case-sensitive search, select the "Match case" option. To search using regular expressions, select the "Regular expression" option.
-
-### Self-destructing messages
-
-If you want to send a message that will be deleted after reading it, take a long press on the send message button. Next to the "Schedule message" and "Send without sound" buttons there will be a menu item called "Delete as read". Select it and set how much time after reading the message should be deleted. Note that the message is deleted by the sender app, not by the Telegram server. This means that if the application from which the message was sent is closed, the message will not be deleted automatically.
-
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelReadMes_En.png)
+When you enter a fake passcode, the app hides the PTelegram version. You can also disable version display entirely in Partisan Settings. In that case, the app will always show only the original Telegram version, regardless of which passcode you enter.
 
 ### Chat IDs
 
-The pages of users, chats, channels display their IDs. If a fake passcode is entered, they will be hidden. Alternatively, they can be disabled in the [Partisan Settings](#Partisan-Settings).
+The app displays chat, user, and channel IDs on their profiles.
 
-![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ID_En.jpg)
+When you enter a fake passcode, the app hides these IDs. You can also disable them manually in Partisan Settings.
+
+### Renaming Chats or Channels
+
+To rename a chat, open its info page, tap the three-dot menu in the top-right corner, and select **“Edit Chat Name.”** The app applies the new name only to your account and only on this device.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/ChangingNameChat_En.png)
+
+**This feature is not suitable for emergency situations!** When you unlock the app with a fake passcode, it shows original chat and channel names. This means the feature won’t help if someone forces you to unlock your messenger. In such cases, use chat deletion or account logout instead. This feature only protects against casual observers.
+
+You can disable chat renaming in [Partisan Settings](#Partisan-Settings). This will reset all renamed chats.  
+
+### Disabling Chat or Channel Avatars
+
+To disable a chat avatar, open the chat’s info page, tap the three-dot menu in the top-right corner, and select **“Disable Avatar.”** If a chat doesn’t have an avatar, this option won’t appear. After you disable it, the app replaces the avatar with a circle showing one or two letters from the chat name.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DisableAv_En.png)
+
+**This feature is not suitable for emergency situations!** When you unlock the app with a fake passcode, avatars remain visible. This means the feature won’t protect you if someone forces you to unlock your messenger. In such cases, use chat deletion or account logout instead. This feature only protects against casual onlookers (e.g., people nearby, coworkers, fellow travelers).
+
+You can deactivate the avatar disable button in [Partisan Settings](#Partisan-Settings). This will reset all disabled avatars.  
+
+### Deleting messages from chat
+
+To delete all your messages in a chat, open the chat (not its info page), tap the three-dot menu in the top-right corner, and select “Delete my messages.” Then confirm the action.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DeletingMess_En.png)
+
+**Note:** You don’t have to delete everything. You can remove only messages that contain specific keywords or phrases. To do this, uncheck “Delete all my messages” and enter the keywords or phrases in the menu that appears.
+
+You can disable the message deletion button in [Partisan Settings](#Partisan-Settings). 
+
+### Delete Messages After Reading
+
+PTelegram lets you send messages that automatically disappear after the recipient reads them (in the official Telegram app, this feature is only available in Secret Chats).
+
+To use it, press and hold the send button. You’ll see the **“Delete As Read”** option. Select it and choose how long the app should wait after the message is read before deleting it.
+
+![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/DelReadMes_En.png)
+
+**Note:** the sender’s app handles deletion (not Telegram’s servers). If you close the app that sent the message, it won’t delete the message automatically.
+
+You can disable the self-destruct message option in [Partisan Settings](#Partisan-Settings). 
 
 ### Saved Channels
-You can use the "Saved channels" tab to read public channels (or chats) without subscribing.
+To read public channels (or chats) without subscribing, use the **"Saved Channels"** section in the menu (this feature does not exist in the official Telegram app). It lets you keep selected channels or chats handy without joining them.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Saved_Channels_En_1.png)
 
-In order to save a channel or chat, you need to select the channels in the dialog list and click on the corresponding item in the menu.
+To save channels or chats you’ve already joined, select them in your chat list and choose the corresponding menu option.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Saved_Channels_En_2.png)
 
-Alternatively, you can save the channel from its window.
+You can also save a channel directly from its page: tap the three-dot menu in the top-right corner and select **“Save.”**
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Saved_Channels_En_3.png)
 
-Saved channels are stored locally on the device and are **not** synced across apps. Channels are sorted by date of last post. You can pin some of the channels and sort them in the order you want. The number of pinned channels is not limited.
+The app stores saved channels locally on your device and **does not** sync them across apps. It sorts them by the date of the latest message. You can also pin any number of channels and arrange them in any order.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Saved_Channels_En_4.png)
 
-If you enter a fake passcode, the saved channel buttons will be hidden. If you need to clear saved channels, you must use the [Clear saved channels](#Clear-saved-channels) action. If saved channels are not used, they can be disabled in the [Partisan Settings](#Partisan-Settings).
+When you enter a fake passcode, the app hides the **"Saved Channels"** section. You can also enable clearing the saved channels list for emergency situations. In that case, the app will permanently delete the list even after you enter the real passcode.
 
-**Technical details.** Saved channels are stored as a list of usernames. For example, the Cyber Partisans channel has the username cpartisans. It is present in links like _https://t.me/cpartisans_ and _@cpartisans_. For this reason, it is not possible to save a private channel, i.e. a channel without a username. If a channel changes username or becomes private, it will disappear from the list.
+If you prefer, you can disable the **"Saved Channels"** section entirely in Partisan Settings.
 
-### Disable reaction to messages
-Setting react can deanonymize a public chat admin if they write anonymously. In order not to accidentally put a reaction, you can disable the ability to install them in the [Partisan Settings](#Partisan-Settings). In this case, the set reactions will be visible.
+_Technical details._ The app stores saved channels as a list of usernames. For example, the Cyber Partisans channel uses the username cpartisans_by, which appears in links like https://t.me/cpartisans_by and @cpartisans_by. Because of this, you can’t save private channels (those without usernames). If a channel changes its username or becomes private, the app removes it from the list.
+
+### Disable Reactions
+
+You can disable reactions to posts and messages in Partisan Settings. The app will still display reactions that users added before you enabled this option.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/React_Messages_En.jpg)
 
@@ -446,20 +479,34 @@ Setting react can deanonymize a public chat admin if they write anonymously. In 
 By default, "Данное сообщение (материал) создано и (или) распространено иностранным средством массовой информации..." is cut out from the messages and posts of the Russian media. If necessary, this behavior can be disabled in [Partisan Settings](#Partisan-Settings).
 
 ### Action on Screen Lock
-When you lock your phone, you can set the app to minimize or close. If the application is minimized, the home screen will open when unlocking, and Telegram can be found in recent applications. This will allow you not to draw the attention of the attacker to the application. If the "Close" option is selected, when locked, the app will close and will not be available in recent apps. In addition to the main action, you can set up clearing the cache. If cache flushing is enabled, then the main activity will not run until the cache is cleared. This may slightly increase the time after which the application closes. When first activated, the time can increase significantly if the cache is too large.
+
+You can configure the app to minimize or close automatically when you lock your phone. This way, you don’t need to exit the app manually before locking the screen — just lock your phone, and PTelegram will handle the rest.
+If the application is minimized, the home screen will open after you unlock your phone, and you can find PTelegram in the recent apps list.
+
+If you choose Close, the app shuts down completely and won’t appear in recent apps.
+
+You can also enable cache clearing as part of this process. In that case, every time you lock your phone while the app is open, it will first clear the cache, then minimize or close, and only then lock the device. This may slightly delay how quickly the app closes or minimizes. If the app has accumulated a large cache, the first cleanup may take noticeably longer.
 
 ![](https://github.com/vivabelarus/Telegram/blob/master/wiki_images/Action_OnScreenLock_En.png)
 
-### Clear drafts on screen lock
-If this option is enabled, drafts will be cleared when the screen is locked.
+### Clear Drafts on Screen Lock
 
-### Show call button
-The call button can be disabled so that you do not accidentally call the interlocutor during a conversation. The button is disabled only in the dialog window, but remains in the user profile. When you enter a fake passcode, the call button is displayed everywhere.
+When you enable this option, the app automatically clears all drafts as soon as you lock your phone.
+
+### Show Call Button
+
+To avoid accidental calls during chats, you can disable the call button. The app hides it only in chat window — it still appears on the user’s profile page.
+
+When you enter a fake passcode, the app shows the call button as it appears in the official Telegram app.
 
 ### Delete messages for everyone by default
-If the option is activated, the "Delete for all"/"Also delete for the other party" checkbox will be automatically checked in the confirmation window for deleting a dialog or messages.
+
+When you enable this option, the app automatically checks **“Delete for everyone”** (or **“Also delete for...”**) in the confirmation dialog whenever you delete messages or conversations.
 
 ### Google Play App Icons
-Partisan Telegram disguised as the official app downloaded from [telegram.org](https://telegram.org/android) and the app icons match that version, not the Google Play version. If you want the app to be disguised as a version of the official app from Google Play, enable the "Google Play App Icons" option in Partisan Settings.
 
-**Important!** After enabling this option, the application icon will not change everywhere and in some menus it will remain the same as it was when the application was installed, that is, without a white outline. Please note that the app cannot perfectly disguise itself as an official application, and specialists may understand that they are dealing with a modified client.
+By default, PTelegram mimics the official app downloaded from [telegram.org](https://telegram.org/android), so it uses that version’s icons rather than the ones from Google Play.
+
+If you want the app to look like the Google Play version, enable “Google Play App Icons” in Partisan Settings.
+
+⚠️**Important!** After you enable this option, the app won’t update the icon everywhere — some menus will still show the original version’s icon without the white outline. This makes the disguise less convincing and may reveal to a specialist that the app is a modified client.
