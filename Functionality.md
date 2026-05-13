@@ -15,7 +15,7 @@ To lock the app immediately when you minimize it or lock your screen, change the
 If auto-lock is set to 1 second, entering a fake passcode will switch it back to 1 minute (as in the original Telegram) to make PTelegram harder to distinguish from the official app.
 
 
-![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/en/AutolockAfter1Second.png)
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/AutolockAfter1Second.png)
 
 ### Brute Force Protection
 
