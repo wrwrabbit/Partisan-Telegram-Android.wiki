@@ -76,6 +76,9 @@ When this option is enabled, entering this fake passcode automatically removes a
 
 Many users set a lock on their device but not on individual apps. A passcode in Telegram may therefore raise suspicion. Passwordless Mode helps the app appear as if it does not use a passcode at all.
 
+
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/PasswordlessMode.png)
+
 If you enable this option, PTelegram runs in fake passcode mode by default, you won't have to enter the passcode to log in to the app. 
 
 To activate Passwordless Mode:
