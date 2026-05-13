@@ -107,6 +107,9 @@ Depending on the situation, Passwordless Mode may either improve safety or reduc
 
 This option lets you pretend like you entered your real passcode instead of a fake one.
 
+
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/OverwriteOriginalPasscode.png)
+
 It can be useful in high-risk situations when for some reasons you can’t hide the fact that you’re using Partisan Telegram. For example, if someone has known you’re using this modified version and forces you to use your real passcode, you can give him the fake passcode with this option enabled.
 
 When the intruder enter this fake passcode, the app quietly performs all configured actions (for example, deleting selected chats or channels). At the same time, the fake passcode disappears from the list and becomes the new real passcode. The app behaves as if you unlocked it with the original passcode.
@@ -138,6 +141,8 @@ Once the limit is reached, the app triggers the configured emergency actions (fo
 ### Activation by timer
 A fake passcode can activate automatically after a period of inactivity.
 
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/ActivateByTimer.png)
+
 The timer starts when you close, minimize, or lock the app. It also continues running while the device is turned off.
 
 The timer resets when:
@@ -159,6 +164,8 @@ Use this feature as a backup in case you cannot enter the fake passcode manually
 You can activate a fake passcode using a fingerprint scan.
 
 This feature is unavailable if fingerprint authentication is disabled in your device settings. You can assign fingerprint activation to only one fake passcode.
+
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/FingerprintActivation.png)
 
 ### Clear Telegram Cache
 
@@ -187,6 +194,9 @@ The app clears proxies last. This means any network-related actions (such as sen
 You can create a backup of a fake passcode and restore it later. This is useful after reinstalling the app, switching devices, or deleting passcodes.
 
 The backup is a string containing encrypted data for the fake passcode. The fake passcode itself serves as the encryption key.
+
+
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/BackupFakePasscode.png)
 
 Make sure to copy and store this backup string in a secure place.
 
@@ -262,9 +272,13 @@ Instead of deleting a chat or channel, you can hide it. Hidden chats will reappe
 
 Strict hiding reduces the chances of the hidden chat (or channel) being discovered, but it also makes the chat less convenient to use. For example, messages received while the chat was hidden may not appear after you enter the real passcode.
 
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/StrictHiding.png)
+
 ### Sessions to Terminate 
 
 In this menu you can choose which sessions will be logged out automatically when the fake passcode is entered.
+
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/SessionsToTerminate.png)
 
 Select specific sessions, tap **“Selected”**, and decide what should happen in an emergency: log them out or keep them active (and log out all others).
 
@@ -304,11 +318,15 @@ When you enable this option and enter the fake passcode, the app clears the Bloc
 
 When you enter the fake passcode, the app automatically hides the Saved Channels button, regardless of your settings. Enable this option, if you also want to clear the saved channels list — so no one can see which channels you saved even after entering the real passcode.
 
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/CleareSavedChannels.png)
+
 ### Clear Drafts
 
 A draft is the text you type in a chat before sending it. If you don’t send a message, you can come back and continue editing it later.
 
 When you enable Clear Drafts and enter the fake passcode, the app clears all drafts.
+
+![](https://github.com/wrwrabbit/Partisan-Telegram-Android/blob/wiki_images/wiki_images/en/ClearDrafts.png)
 
 ### Log out
 
