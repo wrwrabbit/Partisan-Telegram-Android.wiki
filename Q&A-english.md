@@ -44,8 +44,6 @@ PTelegram mirrors this behavior and supports two disguise modes that match those
 
 If you installed PTelegram and noticed that its icon looks different from the Telegram app currently or previously on your phone, you most likely installed a build that mimics a different Telegram version than the one you used before.
 
-For example, starting with version 3.0.12, we began recommending that users disguise PTelegram as the version distributed from Telegram’s official website, because this makes the app harder to distinguish from the original during device inspection.
-
 For more details about the differences between disguise modes, see the documentation below.
 
 ## What is the difference between PTelegram builds with different disguise modes?
@@ -58,8 +56,6 @@ In this build, PTelegram uses the same icon as Telegram downloaded from the [off
 Google Play does not show Telegram as an installed app, just as it wouldn’t if you had actually installed Telegram from the website.
 
 If someone questions why Telegram does not appear in Google Play’s installed apps list, you can plausibly explain that you downloaded it directly from Telegram’s website.
-
-Since version 3.0.12, we recommend this disguise mode because it makes the app harder to distinguish from the original during device inspection.
 
 2. [Disguised as the Telegram version from Google Play](https://github.com/wrwrabbit/Partisan-Telegram-Android/releases/latest/download/PTelegram_GooglePlay.apk).
 
